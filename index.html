@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Datasheet Figures · Example library</title>
+<link rel="stylesheet" href="fonts/open-sans.css">
 <link rel="stylesheet" href="figures.css">
 <link rel="stylesheet" href="gallery.css">
 </head>
@@ -14,52 +15,69 @@
 <p>Four ways to explain signal behavior with inline SVG. Each example uses illustrative values and works offline.</p>
 <section>
 <h2><span class="index">01</span>Request and acknowledge</h2>
-<figure class="ds" style="--ds-width:700px">
+<figure class="ds" style="--ds-width:760px">
 <div class="ds-scroll" tabindex="0" role="region" aria-label="Request and acknowledge">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 198" role="img" aria-labelledby="ack-title" aria-describedby="ack-desc">
-<title id="ack-title">Request and acknowledge</title>
-<desc id="ack-desc">Request rises at 1 ns. Acknowledge rises at 4 ns. Request falls at 6 ns and acknowledge falls at 8 ns. The cursor starts at 4 ns.</desc>
-<path class="ds-grid" d="M110 149H650 M110 142V155 M170 142V155 M230 142V155 M290 142V155 M350 142V155 M410 142V155 M470 142V155 M530 142V155 M590 142V155 M650 142V155"/>
-<path class="ds-guide" d="M170 24V142 M350 24V142"/>
-<path class="ds-rule" d="M170 30H350 M170 25V35 M350 25V35"/>
-<text x="260" y="20" text-anchor="middle">3 ns</text>
-<text x="18" y="68" class="ds-label">REQ</text>
-<text x="18" y="124" class="ds-label">ACK</text>
-<path d="M110 78H166L174 50H466L474 78H650 M110 134H346L354 106H586L594 134H650"/>
-<g data-ds-cursor="" data-ds-origin="110" data-ds-step="60" data-ds-unit="ns" transform="translate(350 0)">
-<path d="M0 42V142"/><path class="ds-solid" d="M-5 37H5L0 45Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 164" role="img" aria-labelledby="request-acknowledge-title" aria-describedby="request-acknowledge-desc">
+<title id="request-acknowledge-title">Request and acknowledge</title>
+<desc id="request-acknowledge-desc">Request rises at 1 ns. Acknowledge rises at 4 ns. Request falls at 6 ns and acknowledge falls at 8 ns.</desc>
+<text x="108" y="18" text-anchor="end" class="ds-num">Time (ns)</text>
+<path class="ds-rule" d="M120 31H750"/>
+<text x="120" y="18" text-anchor="middle" class="ds-num">0</text>
+<path class="ds-rule" d="M120 24v7"/>
+<text x="190" y="18" text-anchor="middle" class="ds-num">1</text>
+<path class="ds-rule" d="M190 24v7"/>
+<text x="260" y="18" text-anchor="middle" class="ds-num">2</text>
+<path class="ds-rule" d="M260 24v7"/>
+<text x="330" y="18" text-anchor="middle" class="ds-num">3</text>
+<path class="ds-rule" d="M330 24v7"/>
+<text x="400" y="18" text-anchor="middle" class="ds-num">4</text>
+<path class="ds-rule" d="M400 24v7"/>
+<text x="470" y="18" text-anchor="middle" class="ds-num">5</text>
+<path class="ds-rule" d="M470 24v7"/>
+<text x="540" y="18" text-anchor="middle" class="ds-num">6</text>
+<path class="ds-rule" d="M540 24v7"/>
+<text x="610" y="18" text-anchor="middle" class="ds-num">7</text>
+<path class="ds-rule" d="M610 24v7"/>
+<text x="680" y="18" text-anchor="middle" class="ds-num">8</text>
+<path class="ds-rule" d="M680 24v7"/>
+<text x="750" y="18" text-anchor="middle" class="ds-num">9</text>
+<path class="ds-rule" d="M750 24v7"/>
+<path class="ds-guide" d="M190 31V129"/>
+<path class="ds-guide" d="M400 31V129"/>
+<text x="108" y="57" text-anchor="end">REQ</text>
+<polyline points="120.00,64.00 186.00,64.00 194.00,40.00 536.00,40.00 544.00,64.00 750.00,64.00"/>
+<text x="108" y="117" text-anchor="end">ACK</text>
+<polyline points="120.00,124.00 396.00,124.00 404.00,100.00 676.00,100.00 684.00,124.00 750.00,124.00"/>
+<path class="ds-rule" d="M190 150v10 M400 150v10 M190 155H400"/>
+<path class="ds-solid" transform="translate(190 155) rotate(180)" d="M0 0L-9 -4V4Z"/>
+<path class="ds-solid" transform="translate(400 155) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<text x="295" y="147" text-anchor="middle" class="ds-note">3 ns</text>
+<g data-ds-cursor="" data-ds-origin="120" data-ds-step="70" data-ds-unit="ns" transform="translate(400 0)">
+<path d="M0 36V129"/><path class="ds-solid" d="M-5 32H5L0 40Z"/>
 </g>
-<text x="110" y="166" text-anchor="middle" class="ds-small">0</text>
-<text x="170" y="166" text-anchor="middle" class="ds-small">1</text>
-<text x="230" y="166" text-anchor="middle" class="ds-small">2</text>
-<text x="290" y="166" text-anchor="middle" class="ds-small">3</text>
-<text x="350" y="166" text-anchor="middle" class="ds-small">4</text>
-<text x="410" y="166" text-anchor="middle" class="ds-small">5</text>
-<text x="470" y="166" text-anchor="middle" class="ds-small">6</text>
-<text x="530" y="166" text-anchor="middle" class="ds-small">7</text>
-<text x="590" y="166" text-anchor="middle" class="ds-small">8</text>
-<text x="650" y="166" text-anchor="middle" class="ds-small">9</text>
-<text x="380" y="190" text-anchor="middle">Time (ns)</text>
 </svg>
 </div>
 <div data-ds-controls hidden><label>Cursor<input type="range" min="0" max="9" value="4"></label><output aria-live="polite">4 ns</output></div>
-<figcaption>ACK rises 3 ns after REQ. Measure the delay between the midpoints of the two rising edges, marked by dashed guides.</figcaption>
+<figcaption>ACK rises 3 ns after REQ. The dashed lines mark the midpoints of the rising edges.</figcaption>
 </figure>
 </section>
 <section>
 <h2><span class="index">02</span>A first-order low-pass filter</h2>
-<figure class="ds" style="--ds-width:700px">
+<figure class="ds" style="--ds-width:386px">
 <div class="ds-scroll" tabindex="0" role="region" aria-label="A first-order low-pass filter">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 180" role="img" aria-labelledby="rc-title" aria-describedby="rc-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 156" role="img" aria-labelledby="rc-title" aria-describedby="rc-desc">
 <title id="rc-title">A first-order low-pass filter</title>
 <desc id="rc-desc">A one kilohm resistor connects the input to the output. A two nanofarad capacitor connects the output to ground.</desc>
-<path d="M96 60H205L213 48L229 72L245 48L261 72L277 48L293 72L301 60H600 M431 60V98 M407 98H455 M407 107H455 M431 107V144 M411 144H451 M418 151H444 M425 158H437"/>
-<circle class="ds-solid" cx="431" cy="60" r="4"/>
-<circle cx="92" cy="60" r="4"/><circle cx="604" cy="60" r="4"/>
-<text x="253" y="30" text-anchor="middle">1 kΩ</text>
-<text x="475" y="107">2 nF</text>
-<text x="47" y="64">V<tspan dy="4" class="ds-small">in</tspan></text>
-<text x="622" y="64">V<tspan dy="4" class="ds-small">out</tspan></text>
+<circle cx="52" cy="42" r="4"/>
+<path d="M56 42H120 M168 42H326 M242 42V87 M226 87H258 M226 96H258 M242 96V137"/>
+<path transform="translate(144 42)" d="M-24 0l4 -8 8 16 8 -16 8 16 8 -16 8 16 4 -8"/>
+<circle cx="242" cy="42" r="3" class="ds-solid"/>
+<path d="M230 137h24 M234.5 142h15 M239 147h6"/>
+<circle cx="330" cy="42" r="4"/>
+<text x="144" y="21" text-anchor="middle">1 kΩ</text>
+<text x="270" y="97" text-anchor="start">2 nF</text>
+<text x="10" y="47">V<tspan dy="4" class="ds-small">in</tspan></text>
+<text x="342" y="47">V<tspan dy="4" class="ds-small">out</tspan></text>
 </svg>
 </div>
 <figcaption>The resistor limits charging current. With an ideal source and no load, the time constant is 1 kΩ × 2 nF = 2 µs.</figcaption>
@@ -67,174 +85,277 @@
 </section>
 <section>
 <h2><span class="index">03</span>Charging after a voltage step</h2>
-<figure class="ds" style="--ds-width:700px">
+<figure class="ds" style="--ds-width:593px">
 <div class="ds-scroll" tabindex="0" role="region" aria-label="Charging after a voltage step">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" role="img" aria-labelledby="step-title" aria-describedby="step-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 593 291" role="img" aria-labelledby="step-title" aria-describedby="step-desc">
 <title id="step-title">Charging after a voltage step</title>
 <desc id="step-desc">For an input step from zero to one volt, the output reaches 0.632 volts after 2 microseconds and 0.993 volts after 10 microseconds.</desc>
-<path class="ds-grid" d="M90 30H640M90 120H640"/>
-<path class="ds-rule" d="M90 26V210H644"/>
-<path class="ds-guide" d="M90 96.22H200V210"/>
-<circle class="ds-solid" cx="200" cy="96.22" r="4"/>
-<text x="214" y="110">0.632 V</text>
-<text transform="translate(24 120) rotate(-90)" text-anchor="middle">Output (V)</text>
-<polyline points="90.00,210.00 92.75,205.56 95.50,201.22 98.25,196.99 101.00,192.87 103.75,188.85 106.50,184.93 109.25,181.10 112.00,177.37 114.75,173.73 117.50,170.18 120.25,166.72 123.00,163.35 125.75,160.05 128.50,156.84 131.25,153.71 134.00,150.66 136.75,147.68 139.50,144.77 142.25,141.94 145.00,139.18 147.75,136.48 150.50,133.85 153.25,131.29 156.00,128.79 158.75,126.35 161.50,123.97 164.25,121.65 167.00,119.39 169.75,117.18 172.50,115.03 175.25,112.93 178.00,110.88 180.75,108.88 183.50,106.93 186.25,105.04 189.00,103.18 191.75,101.38 194.50,99.61 197.25,97.89 200.00,96.22 202.75,94.58 205.50,92.99 208.25,91.43 211.00,89.92 213.75,88.44 216.50,86.99 219.25,85.59 222.00,84.21 224.75,82.88 227.50,81.57 230.25,80.30 233.00,79.06 235.75,77.84 238.50,76.66 241.25,75.51 244.00,74.39 246.75,73.29 249.50,72.22 252.25,71.18 255.00,70.16 257.75,69.17 260.50,68.20 263.25,67.26 266.00,66.34 268.75,65.44 271.50,64.57 274.25,63.72 277.00,62.88 279.75,62.07 282.50,61.28 285.25,60.51 288.00,59.75 290.75,59.02 293.50,58.30 296.25,57.60 299.00,56.92 301.75,56.26 304.50,55.61 307.25,54.98 310.00,54.36 312.75,53.76 315.50,53.17 318.25,52.60 321.00,52.04 323.75,51.50 326.50,50.97 329.25,50.45 332.00,49.94 334.75,49.45 337.50,48.97 340.25,48.50 343.00,48.05 345.75,47.60 348.50,47.17 351.25,46.74 354.00,46.33 356.75,45.93 359.50,45.53 362.25,45.15 365.00,44.78 367.75,44.41 370.50,44.05 373.25,43.71 376.00,43.37 378.75,43.04 381.50,42.72 384.25,42.40 387.00,42.10 389.75,41.80 392.50,41.51 395.25,41.22 398.00,40.95 400.75,40.68 403.50,40.41 406.25,40.15 409.00,39.90 411.75,39.66 414.50,39.42 417.25,39.19 420.00,38.96 422.75,38.74 425.50,38.52 428.25,38.31 431.00,38.11 433.75,37.91 436.50,37.71 439.25,37.52 442.00,37.34 444.75,37.16 447.50,36.98 450.25,36.81 453.00,36.64 455.75,36.48 458.50,36.32 461.25,36.16 464.00,36.01 466.75,35.86 469.50,35.71 472.25,35.57 475.00,35.44 477.75,35.30 480.50,35.17 483.25,35.04 486.00,34.92 488.75,34.80 491.50,34.68 494.25,34.56 497.00,34.45 499.75,34.34 502.50,34.23 505.25,34.13 508.00,34.03 510.75,33.93 513.50,33.83 516.25,33.74 519.00,33.64 521.75,33.55 524.50,33.47 527.25,33.38 530.00,33.30 532.75,33.22 535.50,33.14 538.25,33.06 541.00,32.98 543.75,32.91 546.50,32.84 549.25,32.77 552.00,32.70 554.75,32.63 557.50,32.57 560.25,32.50 563.00,32.44 565.75,32.38 568.50,32.32 571.25,32.27 574.00,32.21 576.75,32.16 579.50,32.10 582.25,32.05 585.00,32.00 587.75,31.95 590.50,31.90 593.25,31.86 596.00,31.81 598.75,31.76 601.50,31.72 604.25,31.68 607.00,31.64 609.75,31.60 612.50,31.56 615.25,31.52 618.00,31.48 620.75,31.44 623.50,31.41 626.25,31.37 629.00,31.34 631.75,31.31 634.50,31.28 637.25,31.24 640.00,31.21"/>
-<text x="75" y="34" text-anchor="end" class="ds-small">1.0</text>
-<text x="75" y="124" text-anchor="end" class="ds-small">0.5</text>
-<text x="75" y="214" text-anchor="end" class="ds-small">0.0</text>
-<text x="90" y="232" text-anchor="middle" class="ds-small">0</text>
-<text x="200" y="232" text-anchor="middle" class="ds-small">2</text>
-<text x="310" y="232" text-anchor="middle" class="ds-small">4</text>
-<text x="420" y="232" text-anchor="middle" class="ds-small">6</text>
-<text x="530" y="232" text-anchor="middle" class="ds-small">8</text>
-<text x="640" y="232" text-anchor="middle" class="ds-small">10</text>
-<text x="365" y="257" text-anchor="middle">Time (µs)</text>
+<path class="ds-rule" d="M78 234v5"/>
+<text x="78" y="255" text-anchor="middle" class="ds-num">0</text>
+<path class="ds-grid" d="M176 10V234"/>
+<path class="ds-rule" d="M176 234v5"/>
+<text x="176" y="255" text-anchor="middle" class="ds-num">2</text>
+<path class="ds-grid" d="M274 10V234"/>
+<path class="ds-rule" d="M274 234v5"/>
+<text x="274" y="255" text-anchor="middle" class="ds-num">4</text>
+<path class="ds-grid" d="M372 10V234"/>
+<path class="ds-rule" d="M372 234v5"/>
+<text x="372" y="255" text-anchor="middle" class="ds-num">6</text>
+<path class="ds-grid" d="M470 10V234"/>
+<path class="ds-rule" d="M470 234v5"/>
+<text x="470" y="255" text-anchor="middle" class="ds-num">8</text>
+<path class="ds-grid" d="M568 10V234"/>
+<path class="ds-rule" d="M568 234v5"/>
+<text x="568" y="255" text-anchor="middle" class="ds-num">10</text>
+<path class="ds-rule" d="M73 234h5"/>
+<text x="68" y="239" text-anchor="end" class="ds-num">0</text>
+<path class="ds-grid" d="M78 181.5H582"/>
+<path class="ds-rule" d="M73 181.5h5"/>
+<text x="68" y="186.5" text-anchor="end" class="ds-num">0.25</text>
+<path class="ds-grid" d="M78 129H582"/>
+<path class="ds-rule" d="M73 129h5"/>
+<text x="68" y="134" text-anchor="end" class="ds-num">0.5</text>
+<path class="ds-grid" d="M78 76.5H582"/>
+<path class="ds-rule" d="M73 76.5h5"/>
+<text x="68" y="81.5" text-anchor="end" class="ds-num">0.75</text>
+<path class="ds-grid" d="M78 24H582"/>
+<path class="ds-rule" d="M73 24h5"/>
+<text x="68" y="29" text-anchor="end" class="ds-num">1</text>
+<path d="M78 10V234H582"/>
+<text x="330" y="279" text-anchor="middle">Time (µs)</text>
+<text transform="translate(20 122) rotate(-90)" text-anchor="middle">Output (V)</text>
+<polyline points="78.00,234.00 80.45,228.82 82.90,223.76 85.35,218.83 87.80,214.02 90.25,209.32 92.70,204.75 95.15,200.29 97.60,195.93 100.05,191.69 102.50,187.55 104.95,183.51 107.40,179.57 109.85,175.73 112.30,171.98 114.75,168.33 117.20,164.77 119.65,161.29 122.10,157.90 124.55,154.60 127.00,151.37 129.45,148.23 131.90,145.16 134.35,142.17 136.80,139.25 139.25,136.40 141.70,133.63 144.15,130.92 146.60,128.28 149.05,125.71 151.50,123.20 153.95,120.75 156.40,118.36 158.85,116.03 161.30,113.76 163.75,111.54 166.20,109.38 168.65,107.27 171.10,105.22 173.55,103.21 176.00,101.25 178.45,99.35 180.90,97.49 183.35,95.67 185.80,93.90 188.25,92.18 190.70,90.49 193.15,88.85 195.60,87.25 198.05,85.69 200.50,84.17 202.95,82.68 205.40,81.23 207.85,79.82 210.30,78.44 212.75,77.10 215.20,75.79 217.65,74.51 220.10,73.26 222.55,72.04 225.00,70.86 227.45,69.70 229.90,68.57 232.35,67.47 234.80,66.40 237.25,65.35 239.70,64.33 242.15,63.33 244.60,62.36 247.05,61.42 249.50,60.49 251.95,59.59 254.40,58.71 256.85,57.86 259.30,57.02 261.75,56.20 264.20,55.41 266.65,54.63 269.10,53.88 271.55,53.14 274.00,52.42 276.45,51.72 278.90,51.03 281.35,50.37 283.80,49.72 286.25,49.08 288.70,48.46 291.15,47.86 293.60,47.27 296.05,46.69 298.50,46.13 300.95,45.59 303.40,45.05 305.85,44.53 308.30,44.03 310.75,43.53 313.20,43.05 315.65,42.58 318.10,42.12 320.55,41.67 323.00,41.24 325.45,40.81 327.90,40.40 330.35,39.99 332.80,39.60 335.25,39.21 337.70,38.84 340.15,38.47 342.60,38.11 345.05,37.76 347.50,37.42 349.95,37.09 352.40,36.77 354.85,36.45 357.30,36.15 359.75,35.85 362.20,35.55 364.65,35.27 367.10,34.99 369.55,34.72 372.00,34.46 374.45,34.20 376.90,33.95 379.35,33.70 381.80,33.46 384.25,33.23 386.70,33.00 389.15,32.78 391.60,32.56 394.05,32.35 396.50,32.14 398.95,31.94 401.40,31.75 403.85,31.55 406.30,31.37 408.75,31.19 411.20,31.01 413.65,30.84 416.10,30.67 418.55,30.50 421.00,30.34 423.45,30.18 425.90,30.03 428.35,29.88 430.80,29.74 433.25,29.60 435.70,29.46 438.15,29.32 440.60,29.19 443.05,29.06 445.50,28.94 447.95,28.82 450.40,28.70 452.85,28.58 455.30,28.47 457.75,28.36 460.20,28.25 462.65,28.15 465.10,28.04 467.55,27.94 470.00,27.85 472.45,27.75 474.90,27.66 477.35,27.57 479.80,27.48 482.25,27.39 484.70,27.31 487.15,27.23 489.60,27.15 492.05,27.07 494.50,27.00 496.95,26.92 499.40,26.85 501.85,26.78 504.30,26.71 506.75,26.64 509.20,26.58 511.65,26.51 514.10,26.45 516.55,26.39 519.00,26.33 521.45,26.28 523.90,26.22 526.35,26.16 528.80,26.11 531.25,26.06 533.70,26.01 536.15,25.96 538.60,25.91 541.05,25.86 543.50,25.82 545.95,25.77 548.40,25.73 550.85,25.69 553.30,25.64 555.75,25.60 558.20,25.56 560.65,25.53 563.10,25.49 565.55,25.45 568.00,25.41"/>
+<circle cx="176" cy="101.255" r="4" class="ds-solid"/>
+<circle cx="274" cy="52.4204" r="4" class="ds-solid"/>
+<circle cx="372" cy="34.4553" r="4" class="ds-solid"/>
+<circle cx="470" cy="27.8463" r="4" class="ds-solid"/>
+<circle cx="568" cy="25.415" r="4" class="ds-solid"/>
+<path class="ds-guide" d="M78 101.255H176"/>
+<text x="191" y="121.255" text-anchor="start" class="ds-note">0.632 V at 2 µs</text>
 </svg>
 </div>
-<figcaption>The dashed guides mark one time constant. The curve uses 1 − exp(−t / 2 µs) for a 1 V step with an initially discharged capacitor.</figcaption>
+<figcaption>The dots are one time constant apart. The dashed line marks the first sample. The curve follows 1 − exp(−t / 2 µs) for a 1 V step.</figcaption>
 </figure>
 </section>
 <section>
 <h2><span class="index">04</span>Timing and voltage sweep</h2>
-<figure class="ds" style="--ds-width:700px">
+<figure class="ds" style="--ds-width:568px">
 <div class="ds-scroll" tabindex="0" role="region" aria-label="Timing and voltage sweep">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 255" role="img" aria-labelledby="sweep-title" aria-describedby="sweep-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 218" role="img" aria-labelledby="sweep-title" aria-describedby="sweep-desc">
 <title id="sweep-title">Timing and voltage sweep</title>
 <desc id="sweep-desc">At zero offset, delays from minus four through plus four taps pass. At plus or minus 30 millivolts no delay passes. The selected point is zero taps and zero millivolts.</desc>
-<defs>
-<pattern id="sweep-hatch" width="6" height="6" patternUnits="userSpaceOnUse">
-<path class="ds-rule" d="M0 6L6 0"/>
-</pattern>
-</defs>
-<text transform="translate(59 110) rotate(-90)" text-anchor="middle">Offset (mV)</text>
-<text x="108" y="34" text-anchor="end" class="ds-small">30</text>
-<rect class="ds-grid" x="126" y="16" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M143 25l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="168" y="16" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M185 25l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="210" y="16" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M227 25l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="252" y="16" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M269 25l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="294" y="16" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="336" y="16" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="378" y="16" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="420" y="16" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M437 25l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="462" y="16" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M479 25l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="504" y="16" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M521 25l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="546" y="16" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M563 25l8 8m0 -8l-8 8"/>
-<text x="108" y="60" text-anchor="end" class="ds-small">20</text>
-<rect class="ds-grid" x="126" y="42" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M143 51l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="168" y="42" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M185 51l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="210" y="42" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="252" y="42" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="294" y="42" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="336" y="42" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="378" y="42" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="420" y="42" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="462" y="42" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="504" y="42" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M521 51l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="546" y="42" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M563 51l8 8m0 -8l-8 8"/>
-<text x="108" y="86" text-anchor="end" class="ds-small">10</text>
-<rect class="ds-grid" x="126" y="68" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M143 77l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="168" y="68" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="210" y="68" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="252" y="68" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="294" y="68" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="336" y="68" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="378" y="68" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="420" y="68" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="462" y="68" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="504" y="68" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="546" y="68" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M563 77l8 8m0 -8l-8 8"/>
-<text x="108" y="112" text-anchor="end" class="ds-small">0</text>
-<rect class="ds-grid" x="126" y="94" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="168" y="94" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="210" y="94" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="252" y="94" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="294" y="94" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="336" y="94" width="42" height="26" fill="none"/>
-<circle cx="357" cy="107" r="7"/>
-<rect class="ds-grid" x="378" y="94" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="420" y="94" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="462" y="94" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="504" y="94" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="546" y="94" width="42" height="26" fill="url(#sweep-hatch)"/>
-<text x="108" y="138" text-anchor="end" class="ds-small">-10</text>
-<rect class="ds-grid" x="126" y="120" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M143 129l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="168" y="120" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="210" y="120" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="252" y="120" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="294" y="120" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="336" y="120" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="378" y="120" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="420" y="120" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="462" y="120" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="504" y="120" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="546" y="120" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M563 129l8 8m0 -8l-8 8"/>
-<text x="108" y="164" text-anchor="end" class="ds-small">-20</text>
-<rect class="ds-grid" x="126" y="146" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M143 155l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="168" y="146" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M185 155l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="210" y="146" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="252" y="146" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="294" y="146" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="336" y="146" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="378" y="146" width="42" height="26" fill="none"/>
-<rect class="ds-grid" x="420" y="146" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="462" y="146" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="504" y="146" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M521 155l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="546" y="146" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M563 155l8 8m0 -8l-8 8"/>
-<text x="108" y="190" text-anchor="end" class="ds-small">-30</text>
-<rect class="ds-grid" x="126" y="172" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M143 181l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="168" y="172" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M185 181l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="210" y="172" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M227 181l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="252" y="172" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M269 181l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="294" y="172" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="336" y="172" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="378" y="172" width="42" height="26" fill="url(#sweep-hatch)"/>
-<rect class="ds-grid" x="420" y="172" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M437 181l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="462" y="172" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M479 181l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="504" y="172" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M521 181l8 8m0 -8l-8 8"/>
-<rect class="ds-grid" x="546" y="172" width="42" height="26" fill="none"/>
-<path class="ds-fault" d="M563 181l8 8m0 -8l-8 8"/>
-<text x="147" y="219" text-anchor="middle" class="ds-small">-5</text>
-<text x="189" y="219" text-anchor="middle" class="ds-small">-4</text>
-<text x="231" y="219" text-anchor="middle" class="ds-small">-3</text>
-<text x="273" y="219" text-anchor="middle" class="ds-small">-2</text>
-<text x="315" y="219" text-anchor="middle" class="ds-small">-1</text>
-<text x="357" y="219" text-anchor="middle" class="ds-small">0</text>
-<text x="399" y="219" text-anchor="middle" class="ds-small">1</text>
-<text x="441" y="219" text-anchor="middle" class="ds-small">2</text>
-<text x="483" y="219" text-anchor="middle" class="ds-small">3</text>
-<text x="525" y="219" text-anchor="middle" class="ds-small">4</text>
-<text x="567" y="219" text-anchor="middle" class="ds-small">5</text>
-<text x="357" y="244" text-anchor="middle">Delay (taps)</text>
+<text transform="translate(20 88) rotate(-90)" text-anchor="middle">Offset (mV)</text>
+<text x="245" y="206" text-anchor="middle">Delay (taps)</text>
+<text x="59" y="27" text-anchor="end" class="ds-num">30</text>
+<rect x="69" y="11" width="32" height="22" class="ds-rule"/>
+<text x="85" y="26" text-anchor="middle" class="ds-small">F</text>
+<rect x="101" y="11" width="32" height="22" class="ds-rule"/>
+<text x="117" y="26" text-anchor="middle" class="ds-small">F</text>
+<rect x="133" y="11" width="32" height="22" class="ds-rule"/>
+<text x="149" y="26" text-anchor="middle" class="ds-small">F</text>
+<rect x="165" y="11" width="32" height="22" class="ds-rule"/>
+<text x="181" y="26" text-anchor="middle" class="ds-small">F</text>
+<rect x="197" y="11" width="32" height="22" class="ds-rule"/>
+<text x="213" y="26" text-anchor="middle" class="ds-small">M</text>
+<rect x="229" y="11" width="32" height="22" class="ds-rule"/>
+<text x="245" y="26" text-anchor="middle" class="ds-small">M</text>
+<rect x="261" y="11" width="32" height="22" class="ds-rule"/>
+<text x="277" y="26" text-anchor="middle" class="ds-small">M</text>
+<rect x="293" y="11" width="32" height="22" class="ds-rule"/>
+<text x="309" y="26" text-anchor="middle" class="ds-small">F</text>
+<rect x="325" y="11" width="32" height="22" class="ds-rule"/>
+<text x="341" y="26" text-anchor="middle" class="ds-small">F</text>
+<rect x="357" y="11" width="32" height="22" class="ds-rule"/>
+<text x="373" y="26" text-anchor="middle" class="ds-small">F</text>
+<rect x="389" y="11" width="32" height="22" class="ds-rule"/>
+<text x="405" y="26" text-anchor="middle" class="ds-small">F</text>
+<text x="59" y="49" text-anchor="end" class="ds-num">20</text>
+<rect x="69" y="33" width="32" height="22" class="ds-rule"/>
+<text x="85" y="48" text-anchor="middle" class="ds-small">F</text>
+<rect x="101" y="33" width="32" height="22" class="ds-rule"/>
+<text x="117" y="48" text-anchor="middle" class="ds-small">F</text>
+<rect x="133" y="33" width="32" height="22" class="ds-rule"/>
+<text x="149" y="48" text-anchor="middle" class="ds-small">M</text>
+<rect x="165" y="33" width="32" height="22" class="ds-rule"/>
+<text x="181" y="48" text-anchor="middle" class="ds-small">M</text>
+<rect x="197" y="33" width="32" height="22" class="ds-shade"/>
+<rect x="197" y="33" width="32" height="22" class="ds-rule"/>
+<text x="213" y="48" text-anchor="middle" class="ds-small">P</text>
+<rect x="229" y="33" width="32" height="22" class="ds-shade"/>
+<rect x="229" y="33" width="32" height="22" class="ds-rule"/>
+<text x="245" y="48" text-anchor="middle" class="ds-small">P</text>
+<rect x="261" y="33" width="32" height="22" class="ds-shade"/>
+<rect x="261" y="33" width="32" height="22" class="ds-rule"/>
+<text x="277" y="48" text-anchor="middle" class="ds-small">P</text>
+<rect x="293" y="33" width="32" height="22" class="ds-rule"/>
+<text x="309" y="48" text-anchor="middle" class="ds-small">M</text>
+<rect x="325" y="33" width="32" height="22" class="ds-rule"/>
+<text x="341" y="48" text-anchor="middle" class="ds-small">M</text>
+<rect x="357" y="33" width="32" height="22" class="ds-rule"/>
+<text x="373" y="48" text-anchor="middle" class="ds-small">F</text>
+<rect x="389" y="33" width="32" height="22" class="ds-rule"/>
+<text x="405" y="48" text-anchor="middle" class="ds-small">F</text>
+<text x="59" y="71" text-anchor="end" class="ds-num">10</text>
+<rect x="69" y="55" width="32" height="22" class="ds-rule"/>
+<text x="85" y="70" text-anchor="middle" class="ds-small">F</text>
+<rect x="101" y="55" width="32" height="22" class="ds-rule"/>
+<text x="117" y="70" text-anchor="middle" class="ds-small">M</text>
+<rect x="133" y="55" width="32" height="22" class="ds-shade"/>
+<rect x="133" y="55" width="32" height="22" class="ds-rule"/>
+<text x="149" y="70" text-anchor="middle" class="ds-small">P</text>
+<rect x="165" y="55" width="32" height="22" class="ds-shade"/>
+<rect x="165" y="55" width="32" height="22" class="ds-rule"/>
+<text x="181" y="70" text-anchor="middle" class="ds-small">P</text>
+<rect x="197" y="55" width="32" height="22" class="ds-shade"/>
+<rect x="197" y="55" width="32" height="22" class="ds-rule"/>
+<text x="213" y="70" text-anchor="middle" class="ds-small">P</text>
+<rect x="229" y="55" width="32" height="22" class="ds-shade"/>
+<rect x="229" y="55" width="32" height="22" class="ds-rule"/>
+<text x="245" y="70" text-anchor="middle" class="ds-small">P</text>
+<rect x="261" y="55" width="32" height="22" class="ds-shade"/>
+<rect x="261" y="55" width="32" height="22" class="ds-rule"/>
+<text x="277" y="70" text-anchor="middle" class="ds-small">P</text>
+<rect x="293" y="55" width="32" height="22" class="ds-shade"/>
+<rect x="293" y="55" width="32" height="22" class="ds-rule"/>
+<text x="309" y="70" text-anchor="middle" class="ds-small">P</text>
+<rect x="325" y="55" width="32" height="22" class="ds-shade"/>
+<rect x="325" y="55" width="32" height="22" class="ds-rule"/>
+<text x="341" y="70" text-anchor="middle" class="ds-small">P</text>
+<rect x="357" y="55" width="32" height="22" class="ds-rule"/>
+<text x="373" y="70" text-anchor="middle" class="ds-small">M</text>
+<rect x="389" y="55" width="32" height="22" class="ds-rule"/>
+<text x="405" y="70" text-anchor="middle" class="ds-small">F</text>
+<text x="59" y="93" text-anchor="end" class="ds-num">0</text>
+<rect x="69" y="77" width="32" height="22" class="ds-rule"/>
+<text x="85" y="92" text-anchor="middle" class="ds-small">M</text>
+<rect x="101" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="101" y="77" width="32" height="22" class="ds-rule"/>
+<text x="117" y="92" text-anchor="middle" class="ds-small">P</text>
+<rect x="133" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="133" y="77" width="32" height="22" class="ds-rule"/>
+<text x="149" y="92" text-anchor="middle" class="ds-small">P</text>
+<rect x="165" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="165" y="77" width="32" height="22" class="ds-rule"/>
+<text x="181" y="92" text-anchor="middle" class="ds-small">P</text>
+<rect x="197" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="197" y="77" width="32" height="22" class="ds-rule"/>
+<text x="213" y="92" text-anchor="middle" class="ds-small">P</text>
+<rect x="229" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="229" y="77" width="32" height="22" class="ds-rule"/>
+<text x="245" y="92" text-anchor="middle" class="ds-small">P</text>
+<circle cx="245" cy="88" r="9"/>
+<rect x="261" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="261" y="77" width="32" height="22" class="ds-rule"/>
+<text x="277" y="92" text-anchor="middle" class="ds-small">P</text>
+<rect x="293" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="293" y="77" width="32" height="22" class="ds-rule"/>
+<text x="309" y="92" text-anchor="middle" class="ds-small">P</text>
+<rect x="325" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="325" y="77" width="32" height="22" class="ds-rule"/>
+<text x="341" y="92" text-anchor="middle" class="ds-small">P</text>
+<rect x="357" y="77" width="32" height="22" class="ds-shade"/>
+<rect x="357" y="77" width="32" height="22" class="ds-rule"/>
+<text x="373" y="92" text-anchor="middle" class="ds-small">P</text>
+<rect x="389" y="77" width="32" height="22" class="ds-rule"/>
+<text x="405" y="92" text-anchor="middle" class="ds-small">M</text>
+<text x="59" y="115" text-anchor="end" class="ds-num">-10</text>
+<rect x="69" y="99" width="32" height="22" class="ds-rule"/>
+<text x="85" y="114" text-anchor="middle" class="ds-small">F</text>
+<rect x="101" y="99" width="32" height="22" class="ds-rule"/>
+<text x="117" y="114" text-anchor="middle" class="ds-small">M</text>
+<rect x="133" y="99" width="32" height="22" class="ds-shade"/>
+<rect x="133" y="99" width="32" height="22" class="ds-rule"/>
+<text x="149" y="114" text-anchor="middle" class="ds-small">P</text>
+<rect x="165" y="99" width="32" height="22" class="ds-shade"/>
+<rect x="165" y="99" width="32" height="22" class="ds-rule"/>
+<text x="181" y="114" text-anchor="middle" class="ds-small">P</text>
+<rect x="197" y="99" width="32" height="22" class="ds-shade"/>
+<rect x="197" y="99" width="32" height="22" class="ds-rule"/>
+<text x="213" y="114" text-anchor="middle" class="ds-small">P</text>
+<rect x="229" y="99" width="32" height="22" class="ds-shade"/>
+<rect x="229" y="99" width="32" height="22" class="ds-rule"/>
+<text x="245" y="114" text-anchor="middle" class="ds-small">P</text>
+<rect x="261" y="99" width="32" height="22" class="ds-shade"/>
+<rect x="261" y="99" width="32" height="22" class="ds-rule"/>
+<text x="277" y="114" text-anchor="middle" class="ds-small">P</text>
+<rect x="293" y="99" width="32" height="22" class="ds-shade"/>
+<rect x="293" y="99" width="32" height="22" class="ds-rule"/>
+<text x="309" y="114" text-anchor="middle" class="ds-small">P</text>
+<rect x="325" y="99" width="32" height="22" class="ds-shade"/>
+<rect x="325" y="99" width="32" height="22" class="ds-rule"/>
+<text x="341" y="114" text-anchor="middle" class="ds-small">P</text>
+<rect x="357" y="99" width="32" height="22" class="ds-rule"/>
+<text x="373" y="114" text-anchor="middle" class="ds-small">M</text>
+<rect x="389" y="99" width="32" height="22" class="ds-rule"/>
+<text x="405" y="114" text-anchor="middle" class="ds-small">F</text>
+<text x="59" y="137" text-anchor="end" class="ds-num">-20</text>
+<rect x="69" y="121" width="32" height="22" class="ds-rule"/>
+<text x="85" y="136" text-anchor="middle" class="ds-small">F</text>
+<rect x="101" y="121" width="32" height="22" class="ds-rule"/>
+<text x="117" y="136" text-anchor="middle" class="ds-small">F</text>
+<rect x="133" y="121" width="32" height="22" class="ds-rule"/>
+<text x="149" y="136" text-anchor="middle" class="ds-small">M</text>
+<rect x="165" y="121" width="32" height="22" class="ds-rule"/>
+<text x="181" y="136" text-anchor="middle" class="ds-small">M</text>
+<rect x="197" y="121" width="32" height="22" class="ds-shade"/>
+<rect x="197" y="121" width="32" height="22" class="ds-rule"/>
+<text x="213" y="136" text-anchor="middle" class="ds-small">P</text>
+<rect x="229" y="121" width="32" height="22" class="ds-shade"/>
+<rect x="229" y="121" width="32" height="22" class="ds-rule"/>
+<text x="245" y="136" text-anchor="middle" class="ds-small">P</text>
+<rect x="261" y="121" width="32" height="22" class="ds-shade"/>
+<rect x="261" y="121" width="32" height="22" class="ds-rule"/>
+<text x="277" y="136" text-anchor="middle" class="ds-small">P</text>
+<rect x="293" y="121" width="32" height="22" class="ds-rule"/>
+<text x="309" y="136" text-anchor="middle" class="ds-small">M</text>
+<rect x="325" y="121" width="32" height="22" class="ds-rule"/>
+<text x="341" y="136" text-anchor="middle" class="ds-small">M</text>
+<rect x="357" y="121" width="32" height="22" class="ds-rule"/>
+<text x="373" y="136" text-anchor="middle" class="ds-small">F</text>
+<rect x="389" y="121" width="32" height="22" class="ds-rule"/>
+<text x="405" y="136" text-anchor="middle" class="ds-small">F</text>
+<text x="59" y="159" text-anchor="end" class="ds-num">-30</text>
+<rect x="69" y="143" width="32" height="22" class="ds-rule"/>
+<text x="85" y="158" text-anchor="middle" class="ds-small">F</text>
+<rect x="101" y="143" width="32" height="22" class="ds-rule"/>
+<text x="117" y="158" text-anchor="middle" class="ds-small">F</text>
+<rect x="133" y="143" width="32" height="22" class="ds-rule"/>
+<text x="149" y="158" text-anchor="middle" class="ds-small">F</text>
+<rect x="165" y="143" width="32" height="22" class="ds-rule"/>
+<text x="181" y="158" text-anchor="middle" class="ds-small">F</text>
+<rect x="197" y="143" width="32" height="22" class="ds-rule"/>
+<text x="213" y="158" text-anchor="middle" class="ds-small">M</text>
+<rect x="229" y="143" width="32" height="22" class="ds-rule"/>
+<text x="245" y="158" text-anchor="middle" class="ds-small">M</text>
+<rect x="261" y="143" width="32" height="22" class="ds-rule"/>
+<text x="277" y="158" text-anchor="middle" class="ds-small">M</text>
+<rect x="293" y="143" width="32" height="22" class="ds-rule"/>
+<text x="309" y="158" text-anchor="middle" class="ds-small">F</text>
+<rect x="325" y="143" width="32" height="22" class="ds-rule"/>
+<text x="341" y="158" text-anchor="middle" class="ds-small">F</text>
+<rect x="357" y="143" width="32" height="22" class="ds-rule"/>
+<text x="373" y="158" text-anchor="middle" class="ds-small">F</text>
+<rect x="389" y="143" width="32" height="22" class="ds-rule"/>
+<text x="405" y="158" text-anchor="middle" class="ds-small">F</text>
+<text x="85" y="184" text-anchor="middle" class="ds-num">-5</text>
+<text x="117" y="184" text-anchor="middle" class="ds-num">-4</text>
+<text x="149" y="184" text-anchor="middle" class="ds-num">-3</text>
+<text x="181" y="184" text-anchor="middle" class="ds-num">-2</text>
+<text x="213" y="184" text-anchor="middle" class="ds-num">-1</text>
+<text x="245" y="184" text-anchor="middle" class="ds-num">0</text>
+<text x="277" y="184" text-anchor="middle" class="ds-num">1</text>
+<text x="309" y="184" text-anchor="middle" class="ds-num">2</text>
+<text x="341" y="184" text-anchor="middle" class="ds-num">3</text>
+<text x="373" y="184" text-anchor="middle" class="ds-num">4</text>
+<text x="405" y="184" text-anchor="middle" class="ds-num">5</text>
+<text x="445" y="53" text-anchor="start">P   Pass</text>
+<text x="445" y="79" text-anchor="start">M  Marginal</text>
+<text x="445" y="105" text-anchor="start">F   Fail</text>
+<circle cx="449" cy="135" r="9"/>
+<text x="467" y="140" text-anchor="start">Selected</text>
 </svg>
 </div>
-<figcaption>Empty cells pass, hatching marks marginal results, and crosses mark failures. The ring marks the selected point. At zero offset, nine consecutive delay settings pass.</figcaption>
+<figcaption>The shaded cells pass. The ring marks the selected point. At zero offset, nine consecutive delay settings pass.</figcaption>
 </figure>
 </section>
 </main>

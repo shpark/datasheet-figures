@@ -1,17 +1,17 @@
-/* Datasheet Figures. Override --ds-* on an ancestor for a custom palette. */
 .ds {
   --_paper: var(--ds-paper, var(--bg, #fff));
-  --_ink: var(--ds-ink, var(--fg, #17212c));
-  --_muted: var(--ds-muted, color-mix(in srgb, currentColor 76%, var(--_paper)));
-  --_grid: var(--ds-grid, color-mix(in srgb, currentColor 28%, var(--_paper)));
+  --_ink: var(--ds-ink, var(--fg, #111));
   color: var(--_ink);
   background: var(--_paper);
   margin: 1.5em 0;
   min-width: 0;
-  font: 14px/1.5 system-ui, sans-serif;
-  font-variant-numeric: tabular-nums;
+  font: 14px/1.5 "Open Sans", system-ui, sans-serif;
 }
-.ds .ds-scroll { overflow-x: auto; container-type: inline-size }
+.ds .ds-scroll {
+  --_min: var(--ds-min, calc(var(--ds-width) * 680 / 760));
+  overflow-x: auto;
+  container-type: inline-size;
+}
 .ds .ds-scroll:focus-visible { outline: 2px solid currentColor; outline-offset: -2px }
 .ds .ds-scroll::before {
   content: "Scroll horizontally for the full drawing";
@@ -19,38 +19,44 @@
   position: sticky;
   left: 0;
   font-size: 12px;
-  color: var(--_muted);
+  font-style: italic;
+  opacity: .85;
   overflow: hidden;
-  max-height: clamp(0px, (var(--ds-width) - 100cqw) * 100, 3em);
+  max-height: clamp(0px, (var(--_min) - 100cqw) * 100, 3em);
 }
 .ds .ds-scroll > svg {
   display: block;
-  width: var(--ds-width);
-  max-width: none;
+  width: 100%;
+  max-width: var(--ds-width);
+  min-width: var(--_min);
   height: auto;
   margin: auto;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.6;
-  stroke-linejoin: round;
 }
-.ds svg text { font: inherit; fill: currentColor; stroke: none; user-select: text }
+.ds figcaption { margin-top: .4em; font: inherit; opacity: .85; text-align: start }
+
+/* SVG primitives */
+.ds svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round }
+.ds svg text { font: 14px "Open Sans", system-ui, sans-serif; fill: currentColor; stroke: none; user-select: text }
 .ds svg .ds-label { font-weight: 600 }
-.ds svg .ds-small { font-size: 12px; fill: var(--_muted) }
+.ds svg .ds-num { font-variant-numeric: tabular-nums }
+.ds svg .ds-small { font-size: 12px }
+.ds svg .ds-note { paint-order: stroke; stroke: var(--_paper); stroke-width: 4 }
 .ds svg .ds-rule { stroke-width: 1 }
-.ds svg .ds-guide { stroke-width: 1; stroke-dasharray: 4 4; stroke: var(--_muted) }
-.ds svg .ds-grid { stroke: var(--_grid); stroke-width: 1 }
+.ds svg .ds-guide { stroke: var(--ds-muted, currentColor); stroke-width: 1; stroke-dasharray: 4 4; opacity: .65 }
+.ds svg .ds-grid { stroke: var(--ds-grid, currentColor); stroke-width: 1; stroke-opacity: .2 }
+.ds svg .ds-second { stroke-dasharray: 7 4 }
+.ds svg .ds-third { stroke-dasharray: 2 4 }
 .ds svg .ds-shade { fill: currentColor; fill-opacity: .12; stroke: none }
 .ds svg .ds-solid { fill: currentColor; stroke: none }
 .ds svg .ds-fault { color: var(--ds-fault, inherit); stroke: currentColor }
-.ds figcaption { margin-top: .8em; font: inherit; text-align: start }
+
 @media print {
   .ds {
-    --_paper: white; --_ink: black; --_muted: #333; --_grid: #aaa;
-    --ds-fault: black;
+    --_paper: white; --_ink: black; --ds-fault: black;
+    --ds-muted: black; --ds-grid: black;
     break-inside: avoid;
   }
   .ds .ds-scroll { overflow: visible; container-type: normal }
   .ds .ds-scroll::before { display: none }
-  .ds .ds-scroll > svg { max-width: 100% }
+  .ds .ds-scroll > svg { min-width: 0 }
 }

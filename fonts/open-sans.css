@@ -1,0 +1,13 @@
+/* Open Sans v17, distributed with mdBook. See OPEN-SANS-LICENSE.txt. */
+@font-face {
+  font-family: "Open Sans";
+  font-weight: 400;
+  font-display: swap;
+  src: url("open-sans-regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Open Sans";
+  font-weight: 600;
+  font-display: swap;
+  src: url("open-sans-semibold.woff2") format("woff2");
+}

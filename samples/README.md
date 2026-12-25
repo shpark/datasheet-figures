@@ -1,6 +1,6 @@
 # Diagram samples
 
-Each drawing is available as an editable SVG and a high-resolution PNG. All values and scenarios are illustrative. The SVGs follow the viewer’s color scheme. PNGs use dark ink on white.
+Each drawing is available as an editable SVG and a high-resolution PNG. All values and scenarios are illustrative. Each SVG uses its natural dimensions and embeds Open Sans. PNGs are 2100 pixels wide with black ink on white.
 
 ## Digital timing
 
@@ -22,7 +22,7 @@ Each drawing is available as an editable SVG and a high-resolution PNG. All valu
 | Resistive divider | [SVG](divider.svg) | [PNG](divider.png) |
 | RC high-pass filter | [SVG](high-pass.svg) | [PNG](high-pass.png) |
 | Pull-up and switch | [SVG](pull-up.svg) | [PNG](pull-up.png) |
-| Parallel termination | [SVG](termination.svg) | [PNG](termination.png) |
+| Line termination | [SVG](termination.svg) | [PNG](termination.png) |
 | Local decoupling | [SVG](bypass.svg) | [PNG](bypass.png) |
 
 ## Response curves

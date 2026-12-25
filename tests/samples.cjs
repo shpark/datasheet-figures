@@ -19,13 +19,25 @@ const {chromium} = require('playwright');
       await page.goto(pathToFileURL(dir+file).href);
       const svg = page.locator('svg');
       assert.equal(await svg.count(), 1, file);
-      const warnings = await svg.evaluate(el => {
+      await page.evaluate(async () => {
+        await Promise.all([...document.fonts].map(face => face.load()));
+        await document.fonts.ready;
+      });
+      const {warnings, ratio} = await svg.evaluate(el => {
         const failures = [];
         for (const a of ['aria-labelledby','aria-describedby']) {
           if (!document.getElementById(el.getAttribute(a))?.textContent) failures.push(a);
         }
+        if (![...document.fonts].some(f => f.family.includes('Open Sans') && f.status==='loaded')) failures.push('font not ready');
+        if (el.viewBox.baseVal.width > 760) failures.push('invalid canvas');
         const frame = el.getBoundingClientRect();
         const labels = [...el.querySelectorAll('text')];
+        const {width, height} = el.viewBox.baseVal;
+        for (const t of el.querySelectorAll('text, tspan')) {
+          const size = parseFloat(getComputedStyle(t).fontSize);
+          const target = t.matches('.ds-small') ? 12 : 14;
+          if (Math.abs(size - target) > 0.01) failures.push('unexpected label size for '+t.textContent);
+        }
         for (const [i,t] of labels.entries()) {
           const r = t.getBoundingClientRect();
           if (r.left<frame.left || r.right>frame.right || r.top<frame.top || r.bottom>frame.bottom)
@@ -37,12 +49,17 @@ const {chromium} = require('playwright');
               failures.push(t.textContent+' overlaps '+other.textContent);
           }
         }
-        return failures;
+        return {warnings:failures, ratio:height/width};
       });
       if (warnings.length) issues.push([file, warnings]);
-      if (process.argv.includes('--export')) await svg.screenshot({path:dir+png});
+      if (process.argv.includes('--export')) {
+        await svg.evaluate(el => {el.style.width='1050px'; el.style.height='auto';});
+        await svg.screenshot({path:dir+png});
+      }
       const data = fs.readFileSync(dir+png);
       assert.equal(data.readUInt32BE(16),2100,png);
+      // The browser rounds the screenshot out to whole CSS pixels at 2x.
+      assert(Math.abs(data.readUInt32BE(20) - 2100*ratio) <= 2, 'PNG aspect ratio for '+png);
     }
     assert.deepEqual(issues,[]);
     console.log(files.length+' indexed SVG and PNG pairs checked');

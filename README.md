@@ -22,7 +22,7 @@ The resistor and capacitor set the time constant to 1 kΩ × 2 nF = 2 µs.
 
 ![The RC filter output reaches 0.632 V after 2 µs and approaches 1 V.](samples/step.svg)
 
-The dashed guides show the output after one time constant.
+The dashed line marks the voltage after one time constant. The dots are 2 µs apart.
 
 </details>
 
@@ -31,23 +31,24 @@ The dashed guides show the output after one time constant.
 
 ![Nine delay settings pass at zero voltage offset. The selected point is at zero taps and zero offset.](samples/sweep.svg)
 
-Empty cells pass, hatched cells are marginal, and crosses mark failures. The ring marks the selected point.
+The shaded cells pass. P, M and F mark pass, marginal and fail. The ring marks the selected point.
 
 </details>
 
 ## Add a figure
 
-Copy [figures.css](figures.css) into your project and load it once. Copy a figure from [index.html](index.html) or start here.
+Copy [figures.css](figures.css) and the [fonts directory](fonts/) into your project. If your book already loads Open Sans, omit the first stylesheet. Copy a figure from [index.html](index.html) or start here.
 
 ```html
+<link rel="stylesheet" href="fonts/open-sans.css">
 <link rel="stylesheet" href="figures.css">
 <figure class="ds" style="--ds-width:380px">
 <div class="ds-scroll" tabindex="0" role="region" aria-label="Enable signal">
 <svg viewBox="0 0 380 88" role="img" aria-labelledby="en-title" aria-describedby="en-desc">
 <title id="en-title">Enable pulse</title>
 <desc id="en-desc">Enable rises, stays high for 5 ns, then returns low.</desc>
-<path d="M16 68H86L94 32H286L294 68H364"/>
-<text x="190" y="21" text-anchor="middle">5 ns</text>
+<path d="M16 65H86L94 31H286L294 65H364"/>
+<text x="190" y="20" text-anchor="middle">5 ns</text>
 </svg>
 </div>
 <figcaption>The enable pulse lasts 5 ns between edge midpoints.</figcaption>
@@ -60,15 +61,20 @@ For mdBook, add the stylesheet to `additional-css` under `[output.html]`. Includ
 
 ## Design rules
 
+Draw at the natural size of the content, with roughly 8 px of margin. The frame can be as narrow as the [vertical divider](samples/divider.svg) or as wide as the [reset sequence](samples/reset-release.svg). The [voltage plot](samples/voltage-floor.svg) uses a 590 × 316 frame, while the [eye diagram](samples/eye.svg) uses 685 × 287.
+
 | Element | Convention |
 | --- | --- |
-| Labels | 14 px system sans, 12 px secondary. Use real text and tspan for indices. Allow 10–11 px only for dense grid annotations after checking readability. |
-| Lines | 1.6 px primary paths, 1 px rules. Use square blocks, zigzag resistors, junction dots and sloped timing edges. |
-| Meaning | Explain dashed guides, shading and hatching. Pair optional fault color with a symbol. Keep the caption accurate in either theme. |
-| Plots | Compute from data or a formula. Label units. Include essential values in the description. |
-| Interaction | Supply a useful initial drawing. Keep controls outside the SVG and support the keyboard. |
+| Labels | Open Sans at 14 px, with tabular numerals on axes. Reserve 12 px for subscripts and dense grid cells. Use semibold for block and state names. |
+| Lines | Use 1.6 px signals and axes, 1 px ticks and guides, and light gray grid lines. Distinguish additional traces with dashes and dots. |
+| Plots | Calculate points from data or a formula. Give axes units and label regions and measurements directly. Put the takeaway in the caption. |
+| Timing | Use a 760 px frame with a shared time axis above the traces. Measure transitions at their midpoints. Draw dimension arrows beneath the signals. |
+| Circuits | Use zigzag resistors, dots at joined wires and circles at terminals. Draw blocks with square corners and states as circles. |
+| Interaction | Supply a useful static drawing. Put keyboard controls outside the SVG. |
 
-The stylesheet scopes drawing rules to `.ds`. Use `.ds-label`, `.ds-small`, `.ds-rule`, `.ds-guide`, `.ds-grid`, `.ds-shade`, `.ds-solid` and `.ds-fault` on SVG elements. Set `--ds-paper` and `--ds-ink` together on a parent for a theme. They fall back to mdBook's `--bg` and `--fg`. Override `--ds-muted`, `--ds-grid` and `--ds-fault` as needed. Faults default to the current ink.
+The stylesheet scopes drawing rules to `.ds`. Use `.ds-label` for names, `.ds-num` for numbers, `.ds-small` for subscripts and `.ds-note` to keep a label legible over a grid. Use `.ds-rule`, `.ds-guide`, `.ds-grid`, `.ds-shade`, `.ds-solid`, `.ds-second` and `.ds-third` to style the geometry.
+
+For light and dark themes, set `--ds-paper` and `--ds-ink` on a parent. They fall back to mdBook's `--bg` and `--fg`. The drawings use black, white and grays by default. Use `--ds-min` to override the minimum readable width if needed.
 
 ## Optional cursor
 
@@ -78,7 +84,7 @@ Load [figures.js](figures.js) after the markup. Call `DatasheetFigures.bindCurso
 
 [SKILL.md](skills/datasheet-figures/SKILL.md) contains the portable authoring and review instructions. Copy the `skills/datasheet-figures` folder into your agent's skills directory or reference the file directly.
 
-The [timing diagram](samples/request-acknowledge.svg) is a standalone drawing. [build_examples.py](build_examples.py) creates the gallery and three SVGs. [build_samples.py](build_samples.py) draws the remaining 36 examples and writes the sample index. Run these commands from the project root to rebuild the collection and test it with Chromium.
+[layout.py](layout.py) provides drawing primitives, axes and waveform timing. [build_examples.py](build_examples.py) creates the gallery and four SVGs. [build_samples.py](build_samples.py) draws the remaining 36 examples and writes the sample index. Run these commands from the project root to rebuild the collection and test it with Chromium.
 
 ```sh
 python3 build_examples.py
@@ -89,6 +95,8 @@ node tests/gallery.cjs
 node tests/samples.cjs --export
 ```
 
-Omit `--export` to check existing files without writing PNGs. The sample checks cover the index, image width, label overlap and clipping. The gallery checks cover offline loading, accessible name and description references, unique IDs, narrow and wide layouts, print sizing, theme changes, cursor movement and the static fallback.
+Omit `--export` to check existing files without writing PNGs. The sample checks cover the index, embedded fonts, aspect ratios, label sizes, overlap and clipping. The gallery checks cover offline loading, accessible name and description references, unique IDs, narrow and wide layouts, print sizing, theme changes, cursor movement and the static fallback.
 
-[MIT license](LICENSE)
+## License
+
+The code and original drawings use the [MIT license](LICENSE). Open Sans v17 regular and semibold come from mdBook 0.5.4 under the [Apache License 2.0](fonts/OPEN-SANS-LICENSE.txt). The standalone SVGs embed the font weights they use. Include the font license when redistributing those files.
