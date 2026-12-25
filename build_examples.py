@@ -16,17 +16,37 @@ html = """<!doctype html>
 """
 def text(x,y,s,cls='',anchor='middle'):
  return f'<text x="{x}" y="{y}" text-anchor="{anchor}"'+(f' class="ds-{cls}"' if cls else '')+f'>{s}</text>\n'
+# Markdown image embeds cannot use the host page's stylesheet.
+examples = Path(__file__).with_name('samples')
+examples.mkdir(exist_ok=True)
+standalone_style = '''<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  text { fill: currentColor; stroke: none; font: 14px system-ui, sans-serif; }
+  .ds-small { font-size: 12px; }
+  .ds-rule { stroke-width: 1; }
+  .ds-grid { stroke-width: 1; stroke-opacity: .32; }
+  .ds-solid { fill: currentColor; stroke: none; }
+  .ds-guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  @media (max-width: 500px) { text { font-size: 18px; } .ds-small { font-size: 16px; } }
+</style>'''
+
 def fig(n,id,title,desc,h,svg,caption,extra=''):
  global html
+ def render_svg(size='', style=''):
+  return f'''<svg {size}xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 {h}" role="img" aria-labelledby="{id}-title" aria-describedby="{id}-desc">
+<title id="{id}-title">{title}</title>
+<desc id="{id}-desc">{desc}</desc>
+{style}{svg.strip()}
+</svg>'''
+ if id != 'ack':
+  size = f'width="1050" height="{h*1.5:g}" '
+  (examples / f'{id}.svg').write_text(render_svg(size, standalone_style + '\n') + '\n')
  html+=f'''<section>
 <h2><span class="index">0{n}</span>{title}</h2>
 <figure class="ds" style="--ds-width:700px">
 <div class="ds-scroll" tabindex="0" role="region" aria-label="{title}">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 {h}" role="img" aria-labelledby="{id}-title" aria-describedby="{id}-desc">
-<title id="{id}-title">{title}</title>
-<desc id="{id}-desc">{desc}</desc>
-{svg.strip()}
-</svg>
+{render_svg()}
 </div>
 {extra}<figcaption>{caption}</figcaption>
 </figure>

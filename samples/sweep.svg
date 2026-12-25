@@ -1,0 +1,146 @@
+<svg width="1050" height="382.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 255" role="img" aria-labelledby="sweep-title" aria-describedby="sweep-desc">
+<title id="sweep-title">Timing and voltage sweep</title>
+<desc id="sweep-desc">At zero offset, delays from minus four through plus four taps pass. At plus or minus 30 millivolts no delay passes. The selected point is zero taps and zero millivolts.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  text { fill: currentColor; stroke: none; font: 14px system-ui, sans-serif; }
+  .ds-small { font-size: 12px; }
+  .ds-rule { stroke-width: 1; }
+  .ds-grid { stroke-width: 1; stroke-opacity: .32; }
+  .ds-solid { fill: currentColor; stroke: none; }
+  .ds-guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  @media (max-width: 500px) { text { font-size: 18px; } .ds-small { font-size: 16px; } }
+</style>
+<defs>
+<pattern id="sweep-hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+<path class="ds-rule" d="M0 6L6 0"/>
+</pattern>
+</defs>
+<text transform="translate(59 110) rotate(-90)" text-anchor="middle">Offset (mV)</text>
+<text x="108" y="34" text-anchor="end" class="ds-small">30</text>
+<rect class="ds-grid" x="126" y="16" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M143 25l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="168" y="16" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M185 25l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="210" y="16" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M227 25l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="252" y="16" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M269 25l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="294" y="16" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="336" y="16" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="378" y="16" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="420" y="16" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M437 25l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="462" y="16" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M479 25l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="504" y="16" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M521 25l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="546" y="16" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M563 25l8 8m0 -8l-8 8"/>
+<text x="108" y="60" text-anchor="end" class="ds-small">20</text>
+<rect class="ds-grid" x="126" y="42" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M143 51l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="168" y="42" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M185 51l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="210" y="42" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="252" y="42" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="294" y="42" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="336" y="42" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="378" y="42" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="420" y="42" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="462" y="42" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="504" y="42" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M521 51l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="546" y="42" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M563 51l8 8m0 -8l-8 8"/>
+<text x="108" y="86" text-anchor="end" class="ds-small">10</text>
+<rect class="ds-grid" x="126" y="68" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M143 77l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="168" y="68" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="210" y="68" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="252" y="68" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="294" y="68" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="336" y="68" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="378" y="68" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="420" y="68" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="462" y="68" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="504" y="68" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="546" y="68" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M563 77l8 8m0 -8l-8 8"/>
+<text x="108" y="112" text-anchor="end" class="ds-small">0</text>
+<rect class="ds-grid" x="126" y="94" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="168" y="94" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="210" y="94" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="252" y="94" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="294" y="94" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="336" y="94" width="42" height="26" fill="none"/>
+<circle cx="357" cy="107" r="7"/>
+<rect class="ds-grid" x="378" y="94" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="420" y="94" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="462" y="94" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="504" y="94" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="546" y="94" width="42" height="26" fill="url(#sweep-hatch)"/>
+<text x="108" y="138" text-anchor="end" class="ds-small">-10</text>
+<rect class="ds-grid" x="126" y="120" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M143 129l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="168" y="120" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="210" y="120" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="252" y="120" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="294" y="120" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="336" y="120" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="378" y="120" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="420" y="120" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="462" y="120" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="504" y="120" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="546" y="120" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M563 129l8 8m0 -8l-8 8"/>
+<text x="108" y="164" text-anchor="end" class="ds-small">-20</text>
+<rect class="ds-grid" x="126" y="146" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M143 155l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="168" y="146" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M185 155l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="210" y="146" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="252" y="146" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="294" y="146" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="336" y="146" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="378" y="146" width="42" height="26" fill="none"/>
+<rect class="ds-grid" x="420" y="146" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="462" y="146" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="504" y="146" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M521 155l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="546" y="146" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M563 155l8 8m0 -8l-8 8"/>
+<text x="108" y="190" text-anchor="end" class="ds-small">-30</text>
+<rect class="ds-grid" x="126" y="172" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M143 181l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="168" y="172" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M185 181l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="210" y="172" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M227 181l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="252" y="172" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M269 181l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="294" y="172" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="336" y="172" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="378" y="172" width="42" height="26" fill="url(#sweep-hatch)"/>
+<rect class="ds-grid" x="420" y="172" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M437 181l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="462" y="172" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M479 181l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="504" y="172" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M521 181l8 8m0 -8l-8 8"/>
+<rect class="ds-grid" x="546" y="172" width="42" height="26" fill="none"/>
+<path class="ds-fault" d="M563 181l8 8m0 -8l-8 8"/>
+<text x="147" y="219" text-anchor="middle" class="ds-small">-5</text>
+<text x="189" y="219" text-anchor="middle" class="ds-small">-4</text>
+<text x="231" y="219" text-anchor="middle" class="ds-small">-3</text>
+<text x="273" y="219" text-anchor="middle" class="ds-small">-2</text>
+<text x="315" y="219" text-anchor="middle" class="ds-small">-1</text>
+<text x="357" y="219" text-anchor="middle" class="ds-small">0</text>
+<text x="399" y="219" text-anchor="middle" class="ds-small">1</text>
+<text x="441" y="219" text-anchor="middle" class="ds-small">2</text>
+<text x="483" y="219" text-anchor="middle" class="ds-small">3</text>
+<text x="525" y="219" text-anchor="middle" class="ds-small">4</text>
+<text x="567" y="219" text-anchor="middle" class="ds-small">5</text>
+<text x="357" y="244" text-anchor="middle">Delay (taps)</text>
+</svg>

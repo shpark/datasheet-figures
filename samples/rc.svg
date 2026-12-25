@@ -1,0 +1,22 @@
+<svg width="1050" height="270" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 180" role="img" aria-labelledby="rc-title" aria-describedby="rc-desc">
+<title id="rc-title">A first-order low-pass filter</title>
+<desc id="rc-desc">A one kilohm resistor connects the input to the output. A two nanofarad capacitor connects the output to ground.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  text { fill: currentColor; stroke: none; font: 14px system-ui, sans-serif; }
+  .ds-small { font-size: 12px; }
+  .ds-rule { stroke-width: 1; }
+  .ds-grid { stroke-width: 1; stroke-opacity: .32; }
+  .ds-solid { fill: currentColor; stroke: none; }
+  .ds-guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  @media (max-width: 500px) { text { font-size: 18px; } .ds-small { font-size: 16px; } }
+</style>
+<path d="M96 60H205L213 48L229 72L245 48L261 72L277 48L293 72L301 60H600 M431 60V98 M407 98H455 M407 107H455 M431 107V144 M411 144H451 M418 151H444 M425 158H437"/>
+<circle class="ds-solid" cx="431" cy="60" r="4"/>
+<circle cx="92" cy="60" r="4"/><circle cx="604" cy="60" r="4"/>
+<text x="253" y="30" text-anchor="middle">1 kΩ</text>
+<text x="475" y="107">2 nF</text>
+<text x="47" y="64">V<tspan dy="4" class="ds-small">in</tspan></text>
+<text x="622" y="64">V<tspan dy="4" class="ds-small">out</tspan></text>
+</svg>

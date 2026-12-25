@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="360" viewBox="0 0 700 240"
+ role="img" aria-labelledby="multiplexer-title" aria-describedby="multiplexer-desc">
+<title id="multiplexer-title">Two-input multiplexer</title>
+<desc id="multiplexer-desc">Select 0 routes A to Y. Select 1 routes B to Y.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Select one of two inputs</text>
+<path class="" d="M262 48L412 85V145L262 182Z"/>
+<text x="283" y="89" text-anchor="middle" class="">0</text>
+<text x="283" y="150" text-anchor="middle" class="">1</text>
+<path class="" d="M116 84L262 84"/>
+<path class="dot" transform="translate(262 84) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M116 145L262 145"/>
+<path class="dot" transform="translate(262 145) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M412 115L566 115"/>
+<path class="dot" transform="translate(566 115) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M337 204L337 164"/>
+<path class="dot" transform="translate(337 164) rotate(-90)" d="M0 0L-9 -4V4Z"/>
+<text x="337" y="224" text-anchor="middle" class="">Select</text>
+<text x="96" y="89" text-anchor="middle" class="">A</text>
+<text x="96" y="150" text-anchor="middle" class="">B</text>
+<text x="586" y="120" text-anchor="middle" class="">Y</text>
+</svg>

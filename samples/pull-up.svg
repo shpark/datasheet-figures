@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="363" viewBox="0 0 700 242"
+ role="img" aria-labelledby="pull-up-title" aria-describedby="pull-up-desc">
+<title id="pull-up-title">Pull-up and switch</title>
+<desc id="pull-up-desc">A 4.7 kΩ resistor pulls the input to 3.3 V. Closing the switch grounds the input.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">The open switch leaves the input high</text>
+<circle cx="120" cy="65" r="4" class=""/>
+<text x="106" y="70" text-anchor="end" class="">3.3 V</text>
+<path class="" d="M124 65H203 M275 65H550 M368 65V113 M368 121L336 165 M368 179V206"/>
+<path transform="translate(203 65)" d="M0 0L6 -10L18 10L30 -10L42 10L54 -10L66 10L72 0"/>
+<text x="239" y="44" text-anchor="middle" class="">4.7 kΩ</text>
+<circle cx="368" cy="65" r="3" class="dot"/>
+<circle cx="368" cy="117" r="4" class=""/>
+<circle cx="368" cy="175" r="4" class=""/>
+<text x="426" y="150" text-anchor="middle" class="">Switch</text>
+<circle cx="554" cy="65" r="4" class=""/>
+<text x="568" y="70" text-anchor="start" class="">Input</text>
+<path class="" d="M350 206h36m-29 7h22m-16 7h10"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="312" viewBox="0 0 700 208"
+ role="img" aria-labelledby="synchronizer-title" aria-describedby="synchronizer-desc">
+<title id="synchronizer-title">Two-stage synchronizer</title>
+<desc id="synchronizer-desc">Two flip-flops in the destination clock domain sample a single asynchronous level in sequence.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Two stages share the destination clock</text>
+<rect x="162" y="56" width="118" height="76" class=""/>
+<text x="221" y="99" text-anchor="middle" class="name">Stage 1</text>
+<path class="" d="M179 132l7 -10l7 10"/>
+<text x="176" y="84" text-anchor="middle" class="small">D</text>
+<text x="266" y="84" text-anchor="middle" class="small">Q</text>
+<rect x="406" y="56" width="118" height="76" class=""/>
+<text x="465" y="99" text-anchor="middle" class="name">Stage 2</text>
+<path class="" d="M423 132l7 -10l7 10"/>
+<text x="420" y="84" text-anchor="middle" class="small">D</text>
+<text x="510" y="84" text-anchor="middle" class="small">Q</text>
+<path class="" d="M108 80L162 80"/>
+<path class="dot" transform="translate(162 80) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M280 80L406 80"/>
+<path class="dot" transform="translate(406 80) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M524 80L590 80"/>
+<path class="dot" transform="translate(590 80) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<text x="62" y="85" text-anchor="middle" class="">Async in</text>
+<text x="636" y="85" text-anchor="middle" class="">Sync out</text>
+<text x="125" y="181" text-anchor="middle" class="">Clock</text>
+<path class="" d="M154 176H430V132 M186 176V132"/>
+<circle cx="186" cy="176" r="3" class="dot"/>
+</svg>

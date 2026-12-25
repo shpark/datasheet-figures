@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="474" viewBox="0 0 700 316"
+ role="img" aria-labelledby="reset-release-title" aria-describedby="reset-release-desc">
+<title id="reset-release-title">Synchronous reset release</title>
+<desc id="reset-release-desc">Active-low reset deasserts at 4 ns. The first stage rises at 5 ns and the second at 7 ns.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Reset releases through two rising clock edges</text>
+<path class="guide" d="M350 38V256"/>
+<path class="guide" d="M438 38V256"/>
+<text x="110" y="69" text-anchor="end" class="name">CLK</text>
+<path class="" d="M130 78H171L177 50H215L221 78H259L265 50H303L309 78H347L353 50H391L397 78H435L441 50H479L485 78H523L529 50H567L573 78H611L617 50H658"/>
+<text x="110" y="121" text-anchor="end" class="name">RESET_N</text>
+<path class="" d="M130 130H303L309 102H658"/>
+<text x="110" y="173" text-anchor="end" class="name">STAGE 1</text>
+<path class="" d="M130 182H347L353 154H658"/>
+<text x="110" y="225" text-anchor="end" class="name">STAGE 2</text>
+<path class="" d="M130 234H435L441 206H658"/>
+<path class="rule" d="M130 256H658"/>
+<path class="rule" d="M130 252v8"/>
+<text x="130" y="277" text-anchor="middle" class="small">0</text>
+<path class="rule" d="M174 252v8"/>
+<text x="174" y="277" text-anchor="middle" class="small">1</text>
+<path class="rule" d="M218 252v8"/>
+<text x="218" y="277" text-anchor="middle" class="small">2</text>
+<path class="rule" d="M262 252v8"/>
+<text x="262" y="277" text-anchor="middle" class="small">3</text>
+<path class="rule" d="M306 252v8"/>
+<text x="306" y="277" text-anchor="middle" class="small">4</text>
+<path class="rule" d="M350 252v8"/>
+<text x="350" y="277" text-anchor="middle" class="small">5</text>
+<path class="rule" d="M394 252v8"/>
+<text x="394" y="277" text-anchor="middle" class="small">6</text>
+<path class="rule" d="M438 252v8"/>
+<text x="438" y="277" text-anchor="middle" class="small">7</text>
+<path class="rule" d="M482 252v8"/>
+<text x="482" y="277" text-anchor="middle" class="small">8</text>
+<path class="rule" d="M526 252v8"/>
+<text x="526" y="277" text-anchor="middle" class="small">9</text>
+<path class="rule" d="M570 252v8"/>
+<text x="570" y="277" text-anchor="middle" class="small">10</text>
+<path class="rule" d="M614 252v8"/>
+<text x="614" y="277" text-anchor="middle" class="small">11</text>
+<path class="rule" d="M658 252v8"/>
+<text x="658" y="277" text-anchor="middle" class="small">12</text>
+<text x="394" y="300" text-anchor="middle" class="">Time (ns)</text>
+</svg>

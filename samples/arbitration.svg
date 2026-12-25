@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="345" viewBox="0 0 700 230"
+ role="img" aria-labelledby="arbitration-title" aria-describedby="arbitration-desc">
+<title id="arbitration-title">Shared memory arbitration</title>
+<desc id="arbitration-desc">Requests from the CPU and DMA engine reach a shared arbiter. Only the granted request reaches memory.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Two requesters share a memory port</text>
+<rect x="34" y="49" width="124" height="56" class=""/>
+<text x="96" y="82" text-anchor="middle" class="name">CPU</text>
+<rect x="34" y="150" width="124" height="56" class=""/>
+<text x="96" y="183" text-anchor="middle" class="name">DMA</text>
+<rect x="278" y="78" width="132" height="98" class=""/>
+<text x="344" y="132" text-anchor="middle" class="name">Arbiter</text>
+<rect x="523" y="96" width="142" height="62" class=""/>
+<text x="594" y="132" text-anchor="middle" class="name">Memory</text>
+<path class="" d="M158 77H218V102 M158 178H218V152"/>
+<path class="" d="M218 102L278 102"/>
+<path class="dot" transform="translate(278 102) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M218 152L278 152"/>
+<path class="dot" transform="translate(278 152) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M410 127L523 127"/>
+<path class="dot" transform="translate(523 127) rotate(0)" d="M0 0L-9 -4V4Z"/>
+</svg>

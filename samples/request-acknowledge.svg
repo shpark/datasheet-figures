@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 224" width="1050" height="280"
+     role="img" aria-labelledby="timing-title" aria-describedby="timing-desc">
+  <title id="timing-title">Request and acknowledge timing</title>
+  <desc id="timing-desc">REQ rises at 1 ns. ACK rises 3 ns later, at 4 ns. REQ falls at 6 ns and ACK falls at 8 ns.</desc>
+  <style>
+    svg { color: #17212c; background: #fff; }
+    @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+    text { fill: currentColor; font: 600 16px system-ui, sans-serif; }
+    .axis text { font-size: 14px; font-weight: 400; font-variant-numeric: tabular-nums; }
+    @media (max-width: 500px) { text { font-size: 23px; } .axis text { font-size: 20px; } }
+    .guide { stroke-dasharray: 4 5; opacity: .64; }
+  </style>
+  <g fill="none" stroke="currentColor">
+    <path class="guide" d="M184 36V166 M388 36V166"/>
+    <path d="M184 24V36 M388 24V36 M184 30H253 M319 30H388"/>
+    <path fill="currentColor" stroke="none" d="M184 30l9 -3v6Z M388 30l-9 -3v6Z"/>
+    <path stroke-width="2" stroke-linejoin="round" d="M116 91H179L189 55H519L529 91H728 M116 151H383L393 115H655L665 151H728"/>
+    <path opacity=".44" d="M116 171H728 M116 166V176 M184 166V176 M252 166V176 M320 166V176 M388 166V176 M456 166V176 M524 166V176 M592 166V176 M660 166V176 M728 166V176"/>
+  </g>
+  <text x="286" y="35" text-anchor="middle">3 ns</text>
+  <g text-anchor="end">
+    <text x="87" y="78">REQ</text>
+    <text x="87" y="138">ACK</text>
+  </g>
+  <g class="axis" text-anchor="middle">
+    <text x="116" y="196">0</text>
+    <text x="184" y="196">1</text>
+    <text x="252" y="196">2</text>
+    <text x="320" y="196">3</text>
+    <text x="388" y="196">4</text>
+    <text x="456" y="196">5</text>
+    <text x="524" y="196">6</text>
+    <text x="592" y="196">7</text>
+    <text x="660" y="196">8</text>
+    <text x="728" y="196">9</text>
+    <text x="779" y="176">Time (ns)</text>
+  </g>
+</svg>

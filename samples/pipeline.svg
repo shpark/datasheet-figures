@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="240" viewBox="0 0 700 160"
+ role="img" aria-labelledby="pipeline-title" aria-describedby="pipeline-desc">
+<title id="pipeline-title">Four-stage instruction pipeline</title>
+<desc id="pipeline-desc">An instruction passes through fetch, decode, execute and writeback. Each stage takes one illustrative cycle.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Four cycles from fetch to writeback</text>
+<rect x="23" y="56" width="132" height="74" class=""/>
+<text x="89" y="88" text-anchor="middle" class="name">Fetch</text>
+<text x="89" y="108" text-anchor="middle" class="small">Cycle 1</text>
+<path class="" d="M155 93L197 93"/>
+<path class="dot" transform="translate(197 93) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="197" y="56" width="132" height="74" class=""/>
+<text x="263" y="88" text-anchor="middle" class="name">Decode</text>
+<text x="263" y="108" text-anchor="middle" class="small">Cycle 2</text>
+<path class="" d="M329 93L371 93"/>
+<path class="dot" transform="translate(371 93) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="371" y="56" width="132" height="74" class=""/>
+<text x="437" y="88" text-anchor="middle" class="name">Execute</text>
+<text x="437" y="108" text-anchor="middle" class="small">Cycle 3</text>
+<path class="" d="M503 93L545 93"/>
+<path class="dot" transform="translate(545 93) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="545" y="56" width="132" height="74" class=""/>
+<text x="611" y="88" text-anchor="middle" class="name">Writeback</text>
+<text x="611" y="108" text-anchor="middle" class="small">Cycle 4</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="285" viewBox="0 0 700 190"
+ role="img" aria-labelledby="fifo-title" aria-describedby="fifo-desc">
+<title id="fifo-title">FIFO occupancy</title>
+<desc id="fifo-desc">The first three slots hold A, B and C in read order. A is next to leave and slot 3 is next to be written.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Three of eight FIFO slots are occupied</text>
+<rect x="102" y="75" width="62" height="50" class="shade"/>
+<text x="133" y="145" text-anchor="middle" class="small">0</text>
+<text x="133" y="105" text-anchor="middle" class="name">A</text>
+<rect x="164" y="75" width="62" height="50" class="shade"/>
+<text x="195" y="145" text-anchor="middle" class="small">1</text>
+<text x="195" y="105" text-anchor="middle" class="name">B</text>
+<rect x="226" y="75" width="62" height="50" class="shade"/>
+<text x="257" y="145" text-anchor="middle" class="small">2</text>
+<text x="257" y="105" text-anchor="middle" class="name">C</text>
+<rect x="288" y="75" width="62" height="50" class=""/>
+<text x="319" y="145" text-anchor="middle" class="small">3</text>
+<rect x="350" y="75" width="62" height="50" class=""/>
+<text x="381" y="145" text-anchor="middle" class="small">4</text>
+<rect x="412" y="75" width="62" height="50" class=""/>
+<text x="443" y="145" text-anchor="middle" class="small">5</text>
+<rect x="474" y="75" width="62" height="50" class=""/>
+<text x="505" y="145" text-anchor="middle" class="small">6</text>
+<rect x="536" y="75" width="62" height="50" class=""/>
+<text x="567" y="145" text-anchor="middle" class="small">7</text>
+<text x="133" y="48" text-anchor="middle" class="">Read next</text>
+<path class="" d="M133 54L133 75"/>
+<path class="dot" transform="translate(133 75) rotate(90)" d="M0 0L-9 -4V4Z"/>
+<text x="319" y="48" text-anchor="middle" class="">Write next</text>
+<path class="" d="M319 54L319 75"/>
+<path class="dot" transform="translate(319 75) rotate(90)" d="M0 0L-9 -4V4Z"/>
+<text x="350" y="174" text-anchor="middle" class="">Slot index</text>
+</svg>

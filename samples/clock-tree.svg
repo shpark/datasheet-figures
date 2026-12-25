@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="420" viewBox="0 0 700 280"
+ role="img" aria-labelledby="clock-tree-title" aria-describedby="clock-tree-desc">
+<title id="clock-tree-title">Clock distribution</title>
+<desc id="clock-tree-desc">A source fans out through two buffers to four sinks. Each path crosses one buffer.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Balanced clock tree with four sinks</text>
+<rect x="40" y="120" width="112" height="60" class=""/>
+<text x="96" y="155" text-anchor="middle" class="name">Source</text>
+<path class="" d="M152 150H212 M212 86V214"/>
+<circle cx="212" cy="150" r="3" class="dot"/>
+<path class="" d="M212 86L274 86"/>
+<path class="dot" transform="translate(274 86) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="274" y="64" width="120" height="44" class=""/>
+<text x="334" y="91" text-anchor="middle" class="name">Buffer</text>
+<path class="" d="M394 86H460 M460 56v60"/>
+<circle cx="460" cy="86" r="3" class="dot"/>
+<path class="" d="M212 214L274 214"/>
+<path class="dot" transform="translate(274 214) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="274" y="192" width="120" height="44" class=""/>
+<text x="334" y="219" text-anchor="middle" class="name">Buffer</text>
+<path class="" d="M394 214H460 M460 184v60"/>
+<circle cx="460" cy="214" r="3" class="dot"/>
+<path class="" d="M460 56L528 56"/>
+<path class="dot" transform="translate(528 56) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="528" y="37" width="121" height="38" class=""/>
+<text x="588.5" y="61" text-anchor="middle" class="name">Sink 1</text>
+<path class="" d="M460 116L528 116"/>
+<path class="dot" transform="translate(528 116) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="528" y="97" width="121" height="38" class=""/>
+<text x="588.5" y="121" text-anchor="middle" class="name">Sink 2</text>
+<path class="" d="M460 184L528 184"/>
+<path class="dot" transform="translate(528 184) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="528" y="165" width="121" height="38" class=""/>
+<text x="588.5" y="189" text-anchor="middle" class="name">Sink 3</text>
+<path class="" d="M460 244L528 244"/>
+<path class="dot" transform="translate(528 244) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<rect x="528" y="225" width="121" height="38" class=""/>
+<text x="588.5" y="249" text-anchor="middle" class="name">Sink 4</text>
+</svg>

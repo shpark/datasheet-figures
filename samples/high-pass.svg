@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="330" viewBox="0 0 700 220"
+ role="img" aria-labelledby="high-pass-title" aria-describedby="high-pass-desc">
+<title id="high-pass-title">RC high-pass filter</title>
+<desc id="high-pass-desc">A 10 nF series capacitor feeds a 1 kΩ resistor to ground. The time constant is 10 µs.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">The series capacitor blocks steady current</text>
+<circle cx="108" cy="76" r="4" class=""/>
+<text x="94" y="81" text-anchor="end" class="">Input</text>
+<path class="" d="M112 76H233 M233 55V97 M244 55V97 M244 76H560 M402 76V95 M402 167V186"/>
+<text x="239" y="45" text-anchor="middle" class="">10 nF</text>
+<path transform="translate(402 95) rotate(90)" d="M0 0L6 -10L18 10L30 -10L42 10L54 -10L66 10L72 0"/>
+<circle cx="402" cy="76" r="3" class="dot"/>
+<path class="" d="M384 186h36m-29 7h22m-16 7h10"/>
+<text x="443" y="135" text-anchor="middle" class="">1 kΩ</text>
+<circle cx="564" cy="76" r="4" class=""/>
+<text x="578" y="81" text-anchor="start" class="">Output</text>
+</svg>

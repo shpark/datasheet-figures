@@ -1,10 +1,39 @@
 # Datasheet Figures
 
-A small HTML, CSS and JavaScript library for engineering manuals. Inline SVG keeps labels selectable and diagrams printable. Every example works offline. The optional script adds a movable measurement cursor.
+An HTML, CSS and JavaScript library for engineering manuals. The diagrams use inline SVG, work offline and print in monochrome.
 
-**[Download the examples](https://github.com/shpark/datasheet-figures/archive/refs/heads/main.zip)** and open `index.html` in a browser. Try switching themes and moving the cursor with the arrow keys.
+![REQ rises at 1 ns and ACK rises at 4 ns, a delay of 3 ns.](samples/request-acknowledge.svg)
 
-[![Gallery of a request and acknowledge waveform, an RC filter, its voltage step response and a timing sweep](preview.png)](index.html)
+**[Browse 40 SVG and PNG pairs](samples/)** · **[Download the examples](https://github.com/shpark/datasheet-figures/archive/refs/heads/main.zip)**
+
+Open `index.html` in the downloaded folder to move the timing cursor and switch themes.
+
+<details>
+<summary>RC low-pass filter</summary>
+
+![A 1 kΩ resistor in series with the input and a 2 nF capacitor from the output to ground.](samples/rc.svg)
+
+The resistor and capacitor set the time constant to 1 kΩ × 2 nF = 2 µs.
+
+</details>
+
+<details>
+<summary>Voltage step response</summary>
+
+![The RC filter output reaches 0.632 V after 2 µs and approaches 1 V.](samples/step.svg)
+
+The dashed guides show the output after one time constant.
+
+</details>
+
+<details>
+<summary>Timing and voltage sweep</summary>
+
+![Nine delay settings pass at zero voltage offset. The selected point is at zero taps and zero offset.](samples/sweep.svg)
+
+Empty cells pass, hatched cells are marginal, and crosses mark failures. The ring marks the selected point.
+
+</details>
 
 ## Add a figure
 
@@ -49,14 +78,17 @@ Load [figures.js](figures.js) after the markup. Call `DatasheetFigures.bindCurso
 
 [SKILL.md](skills/datasheet-figures/SKILL.md) contains the portable authoring and review instructions. Copy the `skills/datasheet-figures` folder into your agent's skills directory or reference the file directly.
 
-Edit [build_examples.py](build_examples.py) and run `python3 build_examples.py` to regenerate the gallery. Python is only needed for regeneration. To check the gallery with Node.js and Playwright, run these commands from the project root.
+The [timing diagram](samples/request-acknowledge.svg) is a standalone drawing. [build_examples.py](build_examples.py) creates the gallery and three SVGs. [build_samples.py](build_samples.py) draws the remaining 36 examples and writes the sample index. Run these commands from the project root to rebuild the collection and test it with Chromium.
 
 ```sh
+python3 build_examples.py
+python3 build_samples.py
 npm install --no-save --package-lock=false playwright
 npx playwright install chromium
 node tests/gallery.cjs
+node tests/samples.cjs --export
 ```
 
-Pass `--snapshot` to refresh the README image. The checks cover offline loading, accessible name and description references, unique IDs, narrow and wide layouts, print sizing, theme changes, cursor movement and the static fallback.
+Omit `--export` to check existing files without writing PNGs. The sample checks cover the index, image width, label overlap and clipping. The gallery checks cover offline loading, accessible name and description references, unique IDs, narrow and wide layouts, print sizing, theme changes, cursor movement and the static fallback.
 
 [MIT license](LICENSE)

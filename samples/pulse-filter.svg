@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="318" viewBox="0 0 700 212"
+ role="img" aria-labelledby="pulse-filter-title" aria-describedby="pulse-filter-desc">
+<title id="pulse-filter-title">Glitch rejection</title>
+<desc id="pulse-filter-desc">A 1 ns input pulse is rejected. A 5 ns pulse passes with a 2 ns delay on both edges.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Output changes after the input holds a new level for 2 ns</text>
+<path class="guide" d="M306 38V152"/>
+<path class="guide" d="M394 38V152"/>
+<path class="guide" d="M526 38V152"/>
+<path class="guide" d="M614 38V152"/>
+<text x="110" y="69" text-anchor="end" class="name">INPUT</text>
+<path class="" d="M130 78H171L177 50H215L221 78H303L309 50H523L529 78H658"/>
+<text x="110" y="121" text-anchor="end" class="name">OUTPUT</text>
+<path class="" d="M130 130H391L397 102H611L617 130H658"/>
+<path class="rule" d="M130 152H658"/>
+<path class="rule" d="M130 148v8"/>
+<text x="130" y="173" text-anchor="middle" class="small">0</text>
+<path class="rule" d="M174 148v8"/>
+<text x="174" y="173" text-anchor="middle" class="small">1</text>
+<path class="rule" d="M218 148v8"/>
+<text x="218" y="173" text-anchor="middle" class="small">2</text>
+<path class="rule" d="M262 148v8"/>
+<text x="262" y="173" text-anchor="middle" class="small">3</text>
+<path class="rule" d="M306 148v8"/>
+<text x="306" y="173" text-anchor="middle" class="small">4</text>
+<path class="rule" d="M350 148v8"/>
+<text x="350" y="173" text-anchor="middle" class="small">5</text>
+<path class="rule" d="M394 148v8"/>
+<text x="394" y="173" text-anchor="middle" class="small">6</text>
+<path class="rule" d="M438 148v8"/>
+<text x="438" y="173" text-anchor="middle" class="small">7</text>
+<path class="rule" d="M482 148v8"/>
+<text x="482" y="173" text-anchor="middle" class="small">8</text>
+<path class="rule" d="M526 148v8"/>
+<text x="526" y="173" text-anchor="middle" class="small">9</text>
+<path class="rule" d="M570 148v8"/>
+<text x="570" y="173" text-anchor="middle" class="small">10</text>
+<path class="rule" d="M614 148v8"/>
+<text x="614" y="173" text-anchor="middle" class="small">11</text>
+<path class="rule" d="M658 148v8"/>
+<text x="658" y="173" text-anchor="middle" class="small">12</text>
+<text x="394" y="196" text-anchor="middle" class="">Time (ns)</text>
+</svg>

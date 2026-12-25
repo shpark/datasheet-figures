@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="396" viewBox="0 0 700 264"
+ role="img" aria-labelledby="ready-valid-title" aria-describedby="ready-valid-desc">
+<title id="ready-valid-title">Ready and valid handshake</title>
+<desc id="ready-valid-desc">Valid is high from 2 to 8 ns and ready from 6 to 10 ns. The transfer occurs at 7 ns.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Both inputs are high at the 7 ns rising edge</text>
+<path class="guide" d="M438 38V204"/>
+<text x="110" y="69" text-anchor="end" class="name">CLK</text>
+<path class="" d="M130 78H171L177 50H215L221 78H259L265 50H303L309 78H347L353 50H391L397 78H435L441 50H479L485 78H523L529 50H567L573 78H611L617 50H658"/>
+<text x="110" y="121" text-anchor="end" class="name">VALID</text>
+<path class="" d="M130 130H215L221 102H479L485 130H658"/>
+<text x="110" y="173" text-anchor="end" class="name">READY</text>
+<path class="" d="M130 182H391L397 154H567L573 182H658"/>
+<path class="rule" d="M130 204H658"/>
+<path class="rule" d="M130 200v8"/>
+<text x="130" y="225" text-anchor="middle" class="small">0</text>
+<path class="rule" d="M174 200v8"/>
+<text x="174" y="225" text-anchor="middle" class="small">1</text>
+<path class="rule" d="M218 200v8"/>
+<text x="218" y="225" text-anchor="middle" class="small">2</text>
+<path class="rule" d="M262 200v8"/>
+<text x="262" y="225" text-anchor="middle" class="small">3</text>
+<path class="rule" d="M306 200v8"/>
+<text x="306" y="225" text-anchor="middle" class="small">4</text>
+<path class="rule" d="M350 200v8"/>
+<text x="350" y="225" text-anchor="middle" class="small">5</text>
+<path class="rule" d="M394 200v8"/>
+<text x="394" y="225" text-anchor="middle" class="small">6</text>
+<path class="rule" d="M438 200v8"/>
+<text x="438" y="225" text-anchor="middle" class="small">7</text>
+<path class="rule" d="M482 200v8"/>
+<text x="482" y="225" text-anchor="middle" class="small">8</text>
+<path class="rule" d="M526 200v8"/>
+<text x="526" y="225" text-anchor="middle" class="small">9</text>
+<path class="rule" d="M570 200v8"/>
+<text x="570" y="225" text-anchor="middle" class="small">10</text>
+<path class="rule" d="M614 200v8"/>
+<text x="614" y="225" text-anchor="middle" class="small">11</text>
+<path class="rule" d="M658 200v8"/>
+<text x="658" y="225" text-anchor="middle" class="small">12</text>
+<text x="394" y="248" text-anchor="middle" class="">Time (ns)</text>
+</svg>

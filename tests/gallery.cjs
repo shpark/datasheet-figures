@@ -22,7 +22,6 @@ const {pathToFileURL} = require('node:url');
         assert.deepEqual(await page.locator('.ds-scroll').evaluateAll(els=>els.map(e=>e.scrollWidth>e.clientWidth)),Array(4).fill(width===390));
       }
       if (javaScriptEnabled) {
-        if (process.argv.includes('--snapshot')) await page.screenshot({path:'preview.png',fullPage:true});
         await page.locator('input').press('ArrowRight');
         assert.equal(await page.locator('output').innerText(),'5 ns');
         assert.equal(await page.locator('[data-ds-cursor]').getAttribute('transform'),'translate(410 0)');

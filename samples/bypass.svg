@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="327" viewBox="0 0 700 218"
+ role="img" aria-labelledby="bypass-title" aria-describedby="bypass-desc">
+<title id="bypass-title">Local decoupling</title>
+<desc id="bypass-desc">A 100 nF capacitor and a 1 µF capacitor connect in parallel across the supply and return near the load.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Two parallel capacitors share the supply rails</text>
+<circle cx="100" cy="65" r="4" class=""/>
+<text x="86" y="70" text-anchor="end" class="">Supply</text>
+<circle cx="100" cy="178" r="4" class=""/>
+<text x="86" y="183" text-anchor="end" class="">Return</text>
+<path class="" d="M104 65H538 M104 178H538"/>
+<rect x="538" y="46" width="116" height="150" class=""/>
+<text x="596" y="126" text-anchor="middle" class="name">Load</text>
+<circle cx="192" cy="65" r="3" class="dot"/>
+<circle cx="192" cy="178" r="3" class="dot"/>
+<path class="" d="M192 65V115 M175 115h34 M175 126h34 M192 126V178"/>
+<text x="251" y="125" text-anchor="middle" class="">1 µF</text>
+<circle cx="364" cy="65" r="3" class="dot"/>
+<circle cx="364" cy="178" r="3" class="dot"/>
+<path class="" d="M364 65V115 M347 115h34 M347 126h34 M364 126V178"/>
+<text x="423" y="125" text-anchor="middle" class="">100 nF</text>
+</svg>

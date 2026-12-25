@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="300" viewBox="0 0 700 200"
+ role="img" aria-labelledby="state-machine-title" aria-describedby="state-machine-desc">
+<title id="state-machine-title">Three-state controller</title>
+<desc id="state-machine-desc">Start moves idle to busy. Completion moves busy to done. Acknowledge returns done to idle.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">One operation per request</text>
+<rect x="43" y="75" width="125" height="60" class=""/>
+<text x="105.5" y="110" text-anchor="middle" class="name">Idle</text>
+<rect x="286" y="75" width="125" height="60" class=""/>
+<text x="348.5" y="110" text-anchor="middle" class="name">Busy</text>
+<rect x="529" y="75" width="125" height="60" class=""/>
+<text x="591.5" y="110" text-anchor="middle" class="name">Done</text>
+<path class="" d="M168 105L286 105"/>
+<path class="dot" transform="translate(286 105) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M411 105L529 105"/>
+<path class="dot" transform="translate(529 105) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<text x="227" y="91" text-anchor="middle" class="">Start</text>
+<text x="470" y="91" text-anchor="middle" class="">Complete</text>
+<path class="" d="M591 135V178H105"/>
+<path class="" d="M105 178L105 135"/>
+<path class="dot" transform="translate(105 135) rotate(-90)" d="M0 0L-9 -4V4Z"/>
+<text x="350" y="167" text-anchor="middle" class="">Acknowledge</text>
+</svg>

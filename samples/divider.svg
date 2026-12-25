@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="330" viewBox="0 0 700 220"
+ role="img" aria-labelledby="divider-title" aria-describedby="divider-desc">
+<title id="divider-title">Resistive divider</title>
+<desc id="divider-desc">Two equal 10 kΩ resistors divide an ideal 3 V input to 1.5 V with no load.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Equal resistances halve the unloaded voltage</text>
+<circle cx="120" cy="72" r="4" class=""/>
+<text x="106" y="77" text-anchor="end" class="">3 V</text>
+<path class="" d="M124 72H205 M277 72H548 M360 72V94 M360 166V185"/>
+<path transform="translate(205 72)" d="M0 0L6 -10L18 10L30 -10L42 10L54 -10L66 10L72 0"/>
+<path transform="translate(360 94) rotate(90)" d="M0 0L6 -10L18 10L30 -10L42 10L54 -10L66 10L72 0"/>
+<circle cx="360" cy="72" r="3" class="dot"/>
+<path class="" d="M342 185h36m-29 7h22m-16 7h10"/>
+<text x="241" y="51" text-anchor="middle" class="">10 kΩ</text>
+<text x="407" y="135" text-anchor="middle" class="">10 kΩ</text>
+<circle cx="552" cy="72" r="4" class=""/>
+<text x="566" y="77" text-anchor="start" class="">1.5 V</text>
+</svg>

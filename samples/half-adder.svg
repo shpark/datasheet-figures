@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="360" viewBox="0 0 700 240"
+ role="img" aria-labelledby="half-adder-title" aria-describedby="half-adder-desc">
+<title id="half-adder-title">Half adder</title>
+<desc id="half-adder-desc">A and B feed an XOR gate for sum and an AND gate for carry. Dots mark connections at branches.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">One-bit addition without carry-in</text>
+<rect x="275" y="48" width="144" height="70" class=""/>
+<text x="347" y="88" text-anchor="middle" class="name">XOR</text>
+<rect x="275" y="148" width="144" height="70" class=""/>
+<text x="347" y="188" text-anchor="middle" class="name">AND</text>
+<text x="67" y="74" text-anchor="middle" class="">A</text>
+<text x="67" y="102" text-anchor="middle" class="">B</text>
+<path class="" d="M85 69L275 69"/>
+<path class="dot" transform="translate(275 69) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M85 97L275 97"/>
+<path class="dot" transform="translate(275 97) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<circle cx="142" cy="69" r="3" class="dot"/>
+<circle cx="202" cy="97" r="3" class="dot"/>
+<path class="" d="M142 69V169 M202 97V197"/>
+<path class="" d="M142 169L275 169"/>
+<path class="dot" transform="translate(275 169) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M202 197L275 197"/>
+<path class="dot" transform="translate(275 197) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M419 83L542 83"/>
+<path class="dot" transform="translate(542 83) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M419 183L542 183"/>
+<path class="dot" transform="translate(542 183) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<text x="578" y="88" text-anchor="middle" class="">Sum</text>
+<text x="578" y="188" text-anchor="middle" class="">Carry</text>
+</svg>

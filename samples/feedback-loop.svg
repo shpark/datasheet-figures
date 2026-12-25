@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="324" viewBox="0 0 700 216"
+ role="img" aria-labelledby="feedback-loop-title" aria-describedby="feedback-loop-desc">
+<title id="feedback-loop-title">Temperature feedback</title>
+<desc id="feedback-loop-desc">A sensor reports temperature to the controller. The controller adjusts a fan that cools the device.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Temperature controls fan speed</text>
+<rect x="46" y="56" width="146" height="64" class=""/>
+<text x="119" y="93" text-anchor="middle" class="name">Controller</text>
+<rect x="278" y="56" width="140" height="64" class=""/>
+<text x="348" y="93" text-anchor="middle" class="name">Fan</text>
+<rect x="506" y="56" width="142" height="64" class=""/>
+<text x="577" y="93" text-anchor="middle" class="name">Device</text>
+<path class="" d="M192 88L278 88"/>
+<path class="dot" transform="translate(278 88) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M418 88L506 88"/>
+<path class="dot" transform="translate(506 88) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<text x="235" y="75" text-anchor="middle" class="small">Speed</text>
+<text x="462" y="75" text-anchor="middle" class="small">Airflow</text>
+<rect x="278" y="144" width="140" height="54" class=""/>
+<text x="348" y="176" text-anchor="middle" class="name">Sensor</text>
+<path class="" d="M577 120V171 M278 171H119"/>
+<path class="" d="M577 171L418 171"/>
+<path class="dot" transform="translate(418 171) rotate(180)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M119 171L119 120"/>
+<path class="dot" transform="translate(119 120) rotate(-90)" d="M0 0L-9 -4V4Z"/>
+<text x="198" y="159" text-anchor="middle" class="small">Temperature</text>
+</svg>

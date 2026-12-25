@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="336" viewBox="0 0 700 224"
+ role="img" aria-labelledby="termination-title" aria-describedby="termination-desc">
+<title id="termination-title">Parallel termination</title>
+<desc id="termination-desc">A 50 Ω resistor terminates a 50 Ω line at the receiver.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">The load resistance matches the line impedance</text>
+<rect x="35" y="50" width="110" height="60" class=""/>
+<text x="90" y="85" text-anchor="middle" class="name">Driver</text>
+<rect x="544" y="50" width="121" height="60" class=""/>
+<text x="604.5" y="85" text-anchor="middle" class="name">Receiver</text>
+<path class="" d="M145 80H202 M382 80H544 M466 80V100 M466 172V190"/>
+<rect x="202" y="65" width="180" height="30" rx="15"/>
+<text x="292" y="85" text-anchor="middle" class="">50 Ω line</text>
+<circle cx="466" cy="80" r="3" class="dot"/>
+<path transform="translate(466 100) rotate(90)" d="M0 0L6 -10L18 10L30 -10L42 10L54 -10L66 10L72 0"/>
+<text x="508" y="142" text-anchor="middle" class="">50 Ω</text>
+<path class="" d="M448 190h36m-29 7h22m-16 7h10"/>
+</svg>

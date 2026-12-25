@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="315" viewBox="0 0 700 210"
+ role="img" aria-labelledby="parity-title" aria-describedby="parity-desc">
+<title id="parity-title">Even parity generator</title>
+<desc id="parity-desc">Two XOR gates combine three inputs. The parity bit is one when the three input bits contain an odd number of ones.</desc>
+<style>
+  svg { color: #17212c; background: #fff; fill: none; stroke: currentColor;
+        stroke-width: 1.6; stroke-linejoin: round; }
+  @media (prefers-color-scheme: dark) { svg { color: #edf3fb; background: #0d1117; } }
+  @media print { svg { color: black; background: white; } }
+  text { font: 14px system-ui, sans-serif; fill: currentColor; stroke: none; }
+  .name { font-weight: 600; }
+  .small { font-size: 12px; }
+  .rule { stroke-width: 1; }
+  .grid { stroke-width: 1; stroke-opacity: .28; }
+  .guide { stroke-width: 1; stroke-dasharray: 4 4; }
+  .second { stroke-dasharray: 7 4; }
+  .dot { stroke: none; fill: currentColor; }
+  .shade { fill: currentColor; fill-opacity: .12; }
+</style>
+<text x="350" y="24" text-anchor="middle" class="name">Adding the parity bit makes the total number of ones even</text>
+<text x="66" y="74" text-anchor="middle" class="">A</text>
+<text x="66" y="106" text-anchor="middle" class="">B</text>
+<text x="66" y="158" text-anchor="middle" class="">C</text>
+<rect x="155" y="52" width="122" height="66" class=""/>
+<text x="216" y="90" text-anchor="middle" class="name">XOR</text>
+<rect x="392" y="95" width="122" height="78" class=""/>
+<text x="453" y="139" text-anchor="middle" class="name">XOR</text>
+<path class="" d="M86 69L155 69"/>
+<path class="dot" transform="translate(155 69) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M86 101L155 101"/>
+<path class="dot" transform="translate(155 101) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M277 85H336V116"/>
+<path class="" d="M336 116L392 116"/>
+<path class="dot" transform="translate(392 116) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M86 153L392 153"/>
+<path class="dot" transform="translate(392 153) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<path class="" d="M514 134L590 134"/>
+<path class="dot" transform="translate(590 134) rotate(0)" d="M0 0L-9 -4V4Z"/>
+<text x="626" y="139" text-anchor="middle" class="">Parity</text>
+</svg>
