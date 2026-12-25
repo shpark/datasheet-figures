@@ -1,0 +1,56 @@
+/* Datasheet Figures. Override --ds-* on an ancestor for a custom palette. */
+.ds {
+  --_paper: var(--ds-paper, var(--bg, #fff));
+  --_ink: var(--ds-ink, var(--fg, #17212c));
+  --_muted: var(--ds-muted, color-mix(in srgb, currentColor 76%, var(--_paper)));
+  --_grid: var(--ds-grid, color-mix(in srgb, currentColor 28%, var(--_paper)));
+  color: var(--_ink);
+  background: var(--_paper);
+  margin: 1.5em 0;
+  min-width: 0;
+  font: 14px/1.5 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.ds .ds-scroll { overflow-x: auto; container-type: inline-size }
+.ds .ds-scroll:focus-visible { outline: 2px solid currentColor; outline-offset: -2px }
+.ds .ds-scroll::before {
+  content: "Scroll horizontally for the full drawing";
+  display: block;
+  position: sticky;
+  left: 0;
+  font-size: 12px;
+  color: var(--_muted);
+  overflow: hidden;
+  max-height: clamp(0px, (var(--ds-width) - 100cqw) * 100, 3em);
+}
+.ds .ds-scroll > svg {
+  display: block;
+  width: var(--ds-width);
+  max-width: none;
+  height: auto;
+  margin: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+.ds svg text { font: inherit; fill: currentColor; stroke: none; user-select: text }
+.ds svg .ds-label { font-weight: 600 }
+.ds svg .ds-small { font-size: 12px; fill: var(--_muted) }
+.ds svg .ds-rule { stroke-width: 1 }
+.ds svg .ds-guide { stroke-width: 1; stroke-dasharray: 4 4; stroke: var(--_muted) }
+.ds svg .ds-grid { stroke: var(--_grid); stroke-width: 1 }
+.ds svg .ds-shade { fill: currentColor; fill-opacity: .12; stroke: none }
+.ds svg .ds-solid { fill: currentColor; stroke: none }
+.ds svg .ds-fault { color: var(--ds-fault, inherit); stroke: currentColor }
+.ds figcaption { margin-top: .8em; font: inherit; text-align: start }
+@media print {
+  .ds {
+    --_paper: white; --_ink: black; --_muted: #333; --_grid: #aaa;
+    --ds-fault: black;
+    break-inside: avoid;
+  }
+  .ds .ds-scroll { overflow: visible; container-type: normal }
+  .ds .ds-scroll::before { display: none }
+  .ds .ds-scroll > svg { max-width: 100% }
+}

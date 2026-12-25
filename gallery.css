@@ -1,0 +1,22 @@
+:root { --ds-ink:#142332; --ds-paper:#fff; --accent:#006c65; color-scheme:light }
+:root[data-theme=dark] { --ds-ink:#edf3fb; --ds-paper:#111b27; --accent:#72ded0; color-scheme:dark }
+body { max-width:760px; margin:0 auto; padding:36px 20px 64px; background:var(--ds-paper); color:var(--ds-ink); font:16px/1.55 system-ui,sans-serif }
+header, footer { display:flex; align-items:center; justify-content:space-between; gap:16px }
+header, .index, footer { font:600 12px/1.5 ui-monospace,monospace; letter-spacing:.08em; color:var(--accent) }
+button { font:inherit; letter-spacing:0; border:1px solid; padding:7px 12px; color:inherit; background:transparent; cursor:pointer }
+button:hover { background:color-mix(in srgb,currentColor 8%,transparent) }
+h1 { font-size:clamp(34px,6vw,52px); letter-spacing:-.045em; line-height:1.1; margin:36px 0 12px }
+p { margin:0 0 36px; max-width:64ch }
+section, footer { border-top:1px solid color-mix(in srgb,currentColor 28%,transparent); padding-top:18px }
+h2 { display:flex; align-items:baseline; gap:18px; font-size:21px; margin:0; letter-spacing:-.02em }
+figure.ds { margin:16px 0 34px }
+.ds figcaption { border-left:2px solid var(--_grid); padding-left:12px }
+[data-ds-controls] { margin:12px 0; text-align:center }
+input { vertical-align:middle; accent-color:var(--accent); width:35%; margin:0 12px }
+output { display:inline-block; min-width:4em }
+a { color:inherit }
+@media print {
+  :root[data-theme], :root { --ds-paper:white; --ds-ink:black; --accent:black; color-scheme:light }
+  button, [data-ds-controls] { display:none }
+  section { break-inside:avoid }
+}
